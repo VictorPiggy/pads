@@ -1,0 +1,346 @@
+(PCB "TK1 ARMREST MOOD LAMP 1.00(241127)"
+ (description
+  (timeStamp "2026 11 25 04 43 45")
+  (program "CAPTURE.EXE" (Version "17.2-2016"))
+  (source "Original data from OrCAD/CAPTURE schematic")
+  (title "")
+  (date "Wednesday, November 25, 2026")
+  (document "C:\\USERS\\PRO\\DESKTOP\\PADS\\1125\\000. ø¨Ω¿ 2\\TK1 ARMREST MOOD LAMP 1.00(241127).DSN")
+  (revision "1.00")
+  (organization "")
+  (address1 "")
+  (address2 "")
+  (address3 "")
+  (address4 "")
+  (partvaluecombine "{Value}")
+  (pcbfootprintcombine "{PCB Footprint}"))
+ (structure )
+ (placement
+  (component "HEADER 2x5_9"
+   (place J2
+    (property 
+     ("Verified date" "2005-12-19")
+     (timestamp 012BA321)
+     ("Verified by" "Lars Helge Mo")
+     ("Source Package" "HEADER 2x5_9")
+     (Value "KM32A-4P-SV")
+     ("PCB Footprint" "KM32A-4P-SV")
+     (FootprintStatus "'Active (Verified)'")
+     (Status Active)
+     (ComponentStatus "'Active (verified)'")
+     (AN "A08-0081"))))
+  (component "IWS-E3536-BGR_0"
+   (place LD2
+    (property 
+     (timestamp 012BA366)
+     ("Source Package" "IWS-E3536-BGR_0")
+     (Value "IWS-E3536-BGR")
+     ("PCB Footprint" "IWS-E3536-BGR"))))
+  (component "T POINT R_1"
+   (place P5
+    (property 
+     (timestamp 012BA318)
+     ("Source Package" "T POINT R_1")
+     (Value TP)
+     ("PCB Footprint" "YR0_TP-0.7")))
+   (place P6
+    (property 
+     (timestamp 012BA3A6)
+     ("Source Package" "T POINT R_1")
+     (Value TP)
+     ("PCB Footprint" "YR0_TP-0.7")))
+   (place P7
+    (property 
+     (timestamp 012BA3AB)
+     ("Source Package" "T POINT R_1")
+     (Value TP)
+     ("PCB Footprint" "YR0_TP-0.7")))
+   (place P8
+    (property 
+     (timestamp 012BA3B0)
+     ("Source Package" "T POINT R_1")
+     (Value TP)
+     ("PCB Footprint" "YR0_TP-0.7"))))
+  (component FMARK
+   (place FM1
+    (property 
+     (timestamp 012B92DD)
+     ("Source Package" FMARK)
+     (Value FMARK)
+     ("PCB Footprint" FMARK)))
+   (place FM2
+    (property 
+     (timestamp 012B92E2)
+     ("Source Package" FMARK)
+     (Value FMARK)
+     ("PCB Footprint" FMARK)))
+   (place FM3
+    (property 
+     (timestamp 012B92E7)
+     ("Source Package" FMARK)
+     (Value FMARK)
+     ("PCB Footprint" FMARK)))
+   (place FM4
+    (property 
+     (timestamp 012B92EC)
+     ("Source Package" FMARK)
+     (Value FMARK)
+     ("PCB Footprint" FMARK))))
+  (component "CAPACITOR NON-POL"
+   (place C10
+    (property 
+     (timestamp 012BA376)
+     ("Source Package" "CAPACITOR NON-POL")
+     (Value 104/1608)
+     ("PCB Footprint" YR0_C1608)))
+   (place C11
+    (property 
+     (timestamp 012BA37E)
+     ("Source Package" "CAPACITOR NON-POL")
+     (Value 104/1608)
+     ("PCB Footprint" YR0_C1608)))
+   (place C12
+    (property 
+     (timestamp 012BA386)
+     ("Source Package" "CAPACITOR NON-POL")
+     (Value 104/1608)
+     ("PCB Footprint" YR0_C1608))))
+  (component "MT-NTH4.0"
+   (place HH1
+    (property 
+     (timestamp 012B92F1)
+     ("Source Package" "MT-NTH4.0")
+     (Value "MT-NTH4.0")
+     ("PCB Footprint" "MT-NTH4.0")))
+   (place HH2
+    (property 
+     (timestamp 012B92F6)
+     ("Source Package" "MT-NTH4.0")
+     (Value "MT-NTH4.0")
+     ("PCB Footprint" "MT-NTH4.0")))
+   (place HH3
+    (property 
+     (timestamp 012B92FB)
+     ("Source Package" "MT-NTH4.0")
+     (Value "MT-NTH4.0")
+     ("PCB Footprint" "MT-NTH4.0")))
+   (place HH4
+    (property 
+     (timestamp 012B9300)
+     ("Source Package" "MT-NTH4.0")
+     (Value "MT-NTH4.0")
+     ("PCB Footprint" "MT-NTH4.0")))))
+ (library
+  (image "IWS-E3536-BGR_0"
+   (property 
+    (sourcelib "D:\\¿Ã±Ÿ»Ò\\ARTWORK\\KA4 PE\\MOOD\\A.01\\»∏∑Œµµ\\KA4 PE  MOOD LAMP_A.01(230104).DSN"))
+   (pin 999 1
+    (property 
+     (pinname 1)
+     (pintype 4)
+     (Name 1)
+     ("Swap Id" "-1")
+     (Type Passive)
+     ("Net Name" R2)
+     (Order 0)
+     ("Is No Connect" False)))
+   (pin 999 2
+    (property 
+     (pinname 2)
+     (pintype 4)
+     (Name 2)
+     ("Swap Id" "-1")
+     (Type Passive)
+     ("Net Name" G2)
+     (Order 1)
+     ("Is No Connect" False)))
+   (pin 999 3
+    (property 
+     (pinname 3)
+     (pintype 4)
+     (Name 3)
+     ("Swap Id" "-1")
+     (Type Passive)
+     ("Net Name" B2)
+     (Order 2)
+     ("Is No Connect" False)))
+   (pin 999 4
+    (property 
+     (pinname 4)
+     (pintype 4)
+     (Name 4)
+     ("Swap Id" "-1")
+     (Type Passive)
+     ("Net Name" N19637029)
+     (Order 3)
+     ("Is No Connect" False)))
+   (pin 999 5
+    (property 
+     (pinname 5)
+     (pintype 4)
+     (Name 5)
+     ("Swap Id" "-1")
+     (Type Passive)
+     ("Net Name" N19637029)
+     (Order 4)
+     ("Is No Connect" False)))
+   (pin 999 6
+    (property 
+     (pinname 6)
+     (pintype 4)
+     (Name 6)
+     ("Swap Id" "-1")
+     (Type Passive)
+     ("Net Name" N19637029)
+     (Order 5)
+     ("Is No Connect" False)))
+   (pin 999 7
+    (property 
+     (pinname 7)
+     (pintype 4)
+     (Name 7)
+     ("Swap Id" "-1")
+     (Type Passive)
+     ("Net Name" N19637029)
+     (Order 6)
+     ("Is No Connect" False)))
+   (pin 999 8
+    (property 
+     (pinname 8)
+     (pintype 4)
+     (Name 8)
+     ("Swap Id" "-1")
+     (Type Passive)
+     ("Net Name" N19637029)
+     (Order 7)
+     ("Is No Connect" False))))
+  (image "MT-NTH4.0"
+   (property 
+    (sourcelib "D:\\00_WORK_2022_YUNJIN\\YJ-LIB.OLB"))
+   (pin 999 1
+    (property 
+     (pinname TP)
+     (pintype 4)
+     (Name TP)
+     (Number 1)
+     ("Swap Id" "-1")
+     (Type Passive)
+     (Order 0)
+     ("Is No Connect" False))))
+  (image FMARK
+   (property 
+    (sourcelib "D:\\00_WORK_2022_YUNJIN\\YJ-LIB.OLB"))
+   (pin 999 1
+    (property 
+     (pinname TP)
+     (pintype 4)
+     (Name TP)
+     (Number 1)
+     ("Swap Id" "-1")
+     (Type Passive)
+     (Order 0)
+     ("Is No Connect" False))))
+  (image "T POINT R_1"
+   (property 
+    (sourcelib "C:\\DOCUMENTS AND SETTINGS\\ADMINISTRATOR\\πŸ≈¡ »≠∏È\\¿±¡¯\\»∏∑Œµµ\\DEBUG1.DSN"))
+   (pin 999 1
+    (property 
+     (pinname TP)
+     (pintype 4)
+     (Name TP)
+     (Number 1)
+     ("Swap Id" "-1")
+     (Type Passive)
+     ("Net Name" N19637029)
+     (Order 0)
+     ("Is No Connect" False))))
+  (image "HEADER 2x5_9"
+   (property 
+    (sourcelib "C:\\USERS\\¿Ãª€µø»Ò\\DESKTOP\\DL3\\DL3 DOOR MOOD LAMP\\DL3-CAR DOOR MOOD LAMP_REV00(180709).DSN")
+    ("Verified date" "2005-12-19")
+    ("Verified by" "Lars Helge Mo")
+    (Status Active))
+   (pin 999 1
+    (property 
+     (pinname 1)
+     (pintype 4)
+     (Name 1)
+     (Number 1)
+     ("Swap Id" "-1")
+     (Type Passive)
+     ("Net Name" N19637029)
+     (Order 0)
+     ("Is No Connect" False)))
+   (pin 999 2
+    (property 
+     (pinname 2)
+     (pintype 4)
+     (Name 2)
+     (Number 2)
+     ("Swap Id" "-1")
+     (Type Passive)
+     ("Net Name" R2)
+     (Order 1)
+     ("Is No Connect" False)))
+   (pin 999 3
+    (property 
+     (pinname 3)
+     (pintype 4)
+     (Name 3)
+     (Number 3)
+     ("Swap Id" "-1")
+     (Type Passive)
+     ("Net Name" G2)
+     (Order 2)
+     ("Is No Connect" False)))
+   (pin 999 4
+    (property 
+     (pinname 4)
+     (pintype 4)
+     (Name 4)
+     (Number 4)
+     ("Swap Id" "-1")
+     (Type Passive)
+     ("Net Name" B2)
+     (Order 3)
+     ("Is No Connect" False))))
+  (image "CAPACITOR NON-POL"
+   (property 
+    (sourcelib C:\\CADENCE\\SPB_16.2\\TOOLS\\CAPTURE\\LIBRARY\\DISCRETE.OLB))
+   (pin 999 1
+    (property 
+     (pinname 1)
+     (pintype 4)
+     (Name 1)
+     (Number 1)
+     ("Swap Id" "-1")
+     (Type Passive)
+     ("Net Name" N19637029)
+     (Order 0)
+     ("Is No Connect" False)))
+   (pin 999 2
+    (property 
+     (pinname 2)
+     (pintype 4)
+     (Name 2)
+     (Number 2)
+     ("Swap Id" "-1")
+     (Type Passive)
+     ("Net Name" R2)
+     (Order 1)
+     ("Is No Connect" False)))))
+ (network
+  (net B2
+   (pins
+     J2-4 P6-1 LD2-3 C12-2))
+  (net G2
+   (pins
+     J2-3 P8-1 LD2-2 C11-2))
+  (net N19637029
+   (pins
+     J2-1 LD2-4 LD2-5 LD2-6 LD2-7 LD2-8 C11-1 C10-1 C12-1
+     P5-1))
+  (net R2
+   (pins
+     J2-2 LD2-1 P7-1 C10-2)))
+)

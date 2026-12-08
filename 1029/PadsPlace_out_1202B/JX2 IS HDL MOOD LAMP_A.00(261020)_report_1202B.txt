@@ -1,0 +1,96 @@
+﻿PadsPlace 1202B  2026-12-02 09:38
+netlist : C:/Users/PRO/Desktop/pads/1029/JX2 IS HDL MOOD LAMP_A.00(261020).asc
+DXF     : C:/Users/PRO/Desktop/pads/1029/JX2_IS HDL MOOD_JX2ALB-1L9204_PCB ASSY-FR DR IS HDL MOOD, LH_R00_261019 - 복사본.dxf
+library : C:/Users/PRO/Desktop/pads/1029/JX2 IS HDL MOOD LAMP_A.00(261020).asc
+config  : C:/Users/PRO/Desktop/pads/1029\padsplace_config.json
+
+① 입력 검증
+[PASS] netlist 부품 : 13개, net 5개
+[PASS] decal 라이브러리 : 7종: YR0_C2012, KH1700138, YR1_SOD-123F, YR1_SOD-123, YR0_LED-3528, YR0_R3216, YR0_TP-0.7
+[PASS] 모든 부품 decal 확인
+[PASS] GND net : GND
+
+② 보드 준비
+       기구도면 닫힌 외곽 후보: #0 21.17x33.32mm@(131.0,158.2) 치수있음, #1 8.58x42.89mm@(228.5,158.2), #2 20.33x33.32mm@(257.6,158.2)
+[WARN] 보드 외곽 선택 : 후보 2개 → 안쪽 요소가 가장 많은 #0 사용
+[INFO] 보드 외곽 정리 : #0 외곽에 붙은 선(해칭·지시선)을 도면 치수 범위로 잘라 냄
+[PASS] 보드 외곽 : #0 20.33 x 33.32 mm (기구도면 위치 131.008,158.211) — config board_size_mm [20.33, 33.32]
+[PASS] LED 위치(기구도면 원) : 중심 (145.573,182.371) r=1.00
+[PASS] 커넥터 위치(기구도면) : 외형 2.40 x 2.90 mm, 핀 표시 1개
+[PASS] 터치 영역(Top keepout) : 3개
+[PASS] 외곽 GND 링 : inset 0.3 mm, 폭 0.6 mm (via pad 0.6 이상)
+
+③ 자동 배치
+       부품 면: Top CN11, LD11 / Bottom C101, D101, D102, R101, R102, R103, TP11, TP12, TP13, TP14, TP15
+[PASS] CN11 배치(기구도면 커넥터 외형에 실크 맞춤) : (6.460,16.670) 270° Top, 실크↔도면 평균 거리 0.012 mm
+[WARN] LD11 배치(기구도면 원 중심) : (14.565,24.160) 0° — LED 방향(R/G/B)은 PADS 에서 확인
+[PASS] D101 배치 : (15.40,17.65) 0° Bottom  [other, CN11.1 위 열, 같은 net 핀이 커넥터 쪽]
+[PASS] C101 배치 : (11.90,17.65) 90° Bottom  [other, 첫 부품, 같은 net 핀까지 거리 합 2.06 mm]
+[PASS] R101 배치 : (17.00,21.25) 90° Bottom  [other, 연결 부품 가까이, 같은 net 핀까지 거리 합 2.38 mm]
+[PASS] R102 배치 : (14.45,21.20) 90° Bottom  [other, 연결 부품 가까이, 같은 net 핀까지 거리 합 5.24 mm]
+[PASS] R103 배치 : (15.00,25.00) 180° Bottom  [other, 연결 부품 가까이, 같은 net 핀까지 거리 합 3.55 mm]
+[PASS] D102 배치 : (11.55,23.40) 270° Bottom  [other, 연결 부품 가까이, 같은 net 핀까지 거리 합 2.22 mm]
+[PASS] TP13 배치 : (9.75,25.00) 0° Bottom  [tp, 같은 net 핀 가까이, 같은 net 핀까지 거리 합 2.03 mm]
+[PASS] TP11 배치 : (10.00,17.75) 0° Bottom  [tp, 같은 net 핀 가까이, 같은 net 핀까지 거리 합 0.20 mm]
+[PASS] TP12 배치 : (17.00,15.75) 0° Bottom  [tp, 같은 net 핀 가까이, 같은 net 핀까지 거리 합 2.07 mm]
+[PASS] TP14 배치 : (18.20,24.60) 0° Bottom  [tp, 같은 net 핀 가까이, 같은 net 핀까지 거리 합 1.94 mm]
+[PASS] TP15 배치 : (10.00,15.75) 0° Bottom  [tp, 같은 net 핀 가까이, 같은 net 핀까지 거리 합 0.26 mm]
+[PASS] TP Bottom 배치 : TP13, TP11, TP12, TP14, TP15
+[PASS] GND 링 조각 : Top 5개(터치 영역·다른 net 패드에서 끊김), Bottom 2개
+[INFO] GND 링 via 제외 : 3개 — 부품 패드 0.5 mm / 부품 외형 0.3 mm 미만
+[INFO] GND via 위치 : 29개 (.asc 에 실제 via 로 넣음, net GND)
+       via 좌표(mm): (0.79,0.85), (0.60,3.83), (0.60,6.88), (0.60,9.94), (0.60,22.14), (0.60,25.18), (0.60,28.23), (2.83,32.38), (5.87,32.54), (8.92,32.70), (11.96,32.58), (14.98,32.72), (18.03,32.72), (19.73,31.38), (19.73,28.33), (19.73,25.28), (19.73,22.23), (19.73,19.18), (19.73,16.14), (19.73,13.09), (19.73,10.04), (19.73,6.99), (19.73,3.94), (19.05,1.36), (16.01,1.21), (12.96,1.04), (9.92,0.89), (6.87,0.73), (3.83,0.64)
+
+④ 배선 (Top = 부품·GND Pour, Bottom = 신호선이 TP 를 지나감, 선 폭 0.30 / 간격 0.20 mm)
+       배선 순서: N19620303 → N19620397 → ILL+ → N19608134
+[PASS] 배선 N19620303 : 핀 3개 연결, 길이 약 5.9 mm, via 1개
+[PASS] 배선 N19620397 : 핀 5개 연결, 길이 약 4.7 mm, via 0개
+[PASS] 배선 ILL+ : 핀 4개 연결, 길이 약 9.2 mm, via 1개
+[PASS] 배선 N19608134 : 핀 4개 연결, 길이 약 5.8 mm, via 0개
+[PASS] 외곽 링 브리지 : CN11.2 ↔ Top 링, 길이 7.61 mm
+[PASS] GND stitch via : 6개 (Top↔Bottom GND Pour 연결)
+[PASS] GND Pour 채움 top : 503.7 mm², 1덩어리 → copper 6조각 (LED GND Solid 1, thermal 3)
+[PASS] GND Pour 채움 bottom : 492.0 mm², 1덩어리 → copper 13조각 (LED GND Solid 0, thermal 3)
+[INFO] GND Pour : Top/Bottom 외곽선(*POUR*) + 채운 copper(L1/L2, net GND) 출력 — PADS 에서 Flood 하지 않아도 됨
+[PASS] 배선 간격 검사 top : 모두 0.2 mm 이상
+[PASS] 배선 간격 검사 bottom : 모두 0.2 mm 이상
+[PASS] via 간격 검사 : 모두 0.5 mm 이상
+[PASS] via-패드 간격 검사 : 모두 0.5 mm 이상
+[PASS] via-부품 외형 간격 검사 : 모두 0.3 mm 이상
+[PASS] 배선 연결 검사 ILL+ : 한 덩어리
+[PASS] 배선 연결 검사 N19608134 : 한 덩어리
+[PASS] 배선 연결 검사 N19620303 : 한 덩어리
+[PASS] 배선 연결 검사 N19620397 : 한 덩어리
+       via 좌표(mm, 보드 기준) — .asc 에 실제 via 로 들어감: N19620303 (17.92,26.01), ILL+ (12.37,19.98), GND (5.60,11.40), GND (12.30,14.70), GND (5.50,22.00), GND (1.70,22.10), GND (3.20,22.10), GND (1.40,11.20)
+
+부품 배치 좌표 (PADS 에서 부품 원점을 이 값으로 이동 / mm, 보드 왼쪽 아래 = 0,0)
+       Ref    X        Y        회전   면
+       C101     11.900   17.650   90.0°  Bottom
+       CN11      6.460   16.670  270.0°  Top
+       D101     15.400   17.650    0.0°  Bottom
+       D102     11.550   23.400  270.0°  Bottom
+       LD11     14.565   24.160    0.0°  Top
+       R101     17.000   21.250   90.0°  Bottom
+       R102     14.450   21.200   90.0°  Bottom
+       R103     15.000   25.000  180.0°  Bottom
+       TP11     10.000   17.750    0.0°  Bottom
+       TP12     17.000   15.750    0.0°  Bottom
+       TP13      9.750   25.000    0.0°  Bottom
+       TP14     18.200   24.600    0.0°  Bottom
+       TP15     10.000   15.750    0.0°  Bottom
+       DXF 레이어: Top/Bottom = 각 면 GND 링(mirror 없음)
+         Top 영역(외곽+Top 링+터치 영역+Top 부품 참조선, via 표시는 dxf-* 층만) → dxf-TOP, Solder Mask Top, Silkscreen Top
+         Top 영역 + Bottom 부품(TP) 참조선을 좌우 mirror → dxf-BOT, Silkscreen Bottom (Bottom view 그림)
+
+출력
+       JX2 IS HDL MOOD LAMP_A.00(261020)_PLACE_1202B.asc : 부품 배치(정렬) + 연결 + 보드 외곽 + keepout + GND 링(L1·L2) + Top 영역 선(L3·L21·L26) + mirror 선(L4·L29) — File > New 후 File > Import (netlist Import 불필요)
+       층별 DXF (PADS 에서 층 선택 칸을 그 층으로 바꾼 뒤 Import, 단위 Metric):
+         L01 Top                ← JX2 IS HDL MOOD LAMP_A.00(261020)_L01_Top_1202B.dxf
+         L02 Bottom             ← JX2 IS HDL MOOD LAMP_A.00(261020)_L02_Bottom_1202B.dxf
+         L03 dxf-TOP            ← JX2 IS HDL MOOD LAMP_A.00(261020)_L03_dxf-TOP_1202B.dxf
+         L04 dxf-BOT            ← JX2 IS HDL MOOD LAMP_A.00(261020)_L04_dxf-BOT_1202B.dxf
+         L21 Solder Mask Top    ← JX2 IS HDL MOOD LAMP_A.00(261020)_L21_Solder_Mask_Top_1202B.dxf
+         L26 Silkscreen Top     ← JX2 IS HDL MOOD LAMP_A.00(261020)_L26_Silkscreen_Top_1202B.dxf
+         L29 Silkscreen Bottom  ← JX2 IS HDL MOOD LAMP_A.00(261020)_L29_Silkscreen_Bottom_1202B.dxf
+
+결과: FAIL 0, WARN 2

@@ -1,0 +1,244 @@
+PadsArtwork v2.8  2026-11-23 10:49
+출력: C:\Users\PRO\Desktop\pads\1103\nq6\PadsArtwork_20261123_104604\HH4_artwork.asc
+
+- 입력 netlist: HH4.asc (PADS 형식) 부품 195, Net 80
+- 설정: padsart_config.json (범용 (회로 전용 설정 없음))
+- 데칼 라이브러리 padsart_decals.json: 10개
+- Board outline: LX3a_single_board_outline.dxf  (왼쪽 아래 = 원점 0,0) cutout 0개, 크기 21.75 × 20.70 mm, 부품 이동 (+0.00, +0.00) mm
+- GND ring 생성: LX3a_single_board_outline.dxf 에서 0.30~0.60 mm 띠, 위/아래 가운데 0.40 mm 틈 → 조각 2개 (Layer 2, net GND)
+-   보드 외곽 21.75 × 20.70 mm, 부품·배선은 ring 안쪽선에서 0.30 mm 이상
+- Copper pour 영역: Top GND, 보드 외곽에서 0.60 mm 안쪽, 꼭짓점 110개 (Import 후 Pour Manager > Flood)
+- Copper pour 영역: Bottom GND, 보드 외곽에서 0.45 mm 안쪽, 꼭짓점 149개 (Import 후 Pour Manager > Flood)
+- C104: 데칼 YR0_C1608 라이브러리에 없음 → 이름으로 추정 (핀 1, 2)
+- D107: 데칼 YR0_SOD-123 라이브러리에 없음 → 이름으로 추정 (핀 1, 2)
+- Q101: 데칼 YR0_SOT23_N1 라이브러리에 없음 → 이름으로 추정 (핀 B, C, E)
+- Copper pour net (배선 제외, 연결 정보만 출력): GND
+- ※ GND Via 를 넣을 경로를 찾지 못함 → PADS 에서 pour 후 Via 직접 추가
+- 배치 재시도 2회 → 부품 간격 1.50 mm 결과 사용 (미배선 1430)
+- Ref.Des. 표시: 33개 (높이 1.00 mm, 선폭 0.12 mm)  ※ 겹침 남음: Q110
+- 외곽 + GND ring DXF: HH4_outline_GND_RING.dxf
+- 데칼 출처 [PADS export pads_export_test2.asc]: YR0_C2012, YR0_LED-3528, YR0_TP-0.7
+- 데칼 출처 [이름 규격 추정(IPC nominal) — PADS export 로 교체 권장]: YR0_C1608, YR0_SOD-123, YR0_SOT23_N1
+- 데칼 출처 [추정 — 목표 Gerber(LX3a A.00) 패드 중심 측정 + 사용자 PADS 화면. PADS export 받으면 교체]: YR0_R1608
+
+[설계 규칙 검사]
+  OK  R1 TP 는 모두 Bottom                  TP 1개 모두 Bottom
+  OK  R2 TP 간격 ≥ 2.0 mm                  TP 1개 이하
+  --  R3 GND Via ≥ 1                     GND = Copper pour 처리 → pour 후 Top/Bottom 연결 Via 직접 추가·확인
+  NG  R3 GND TP ≥ 1                      netlist 에 GND TP 없음 → 회로도에 추가 필요
+  OK  R4 부품이 트레이스 중간에 오지 않음              위반 없음
+  OK  R5 Pad–Via 겹침 없음 (≥ 0.50 mm)       위반 없음
+  OK  간격 (다른 Net 트레이스·Via)               위반 없음
+  OK  보드 외곽 안쪽 (≥ 0.30 mm)               패드·배선·Via 모두 안쪽, 최소 0.47 mm
+  OK  연결성 (모든 연결 배선)                     모든 Net 연결 완료
+
+[부품 배치]
+  C101   YR0_C2012      (  11.010,   18.678) ori 180 bottom 데칼 YR0_C2012
+  C102   YR0_C2012      (  19.044,   14.832) ori 270 bottom 데칼 YR0_C2012
+  C103   YR0_C2012      (   2.580,   10.550) ori  90 bottom 데칼 YR0_C2012
+  C104   YR0_C1608      (  10.947,    2.580) ori 180 bottom 데칼 YR0_C1608
+  C105   YR0_C1608      (  15.462,   19.049) ori   0 bottom 데칼 YR0_C1608
+  C106   YR0_C1608      (   6.653,   19.049) ori 180 bottom 데칼 YR0_C1608
+  C107   YR0_C1608      (   2.917,   14.993) ori 270 bottom 데칼 YR0_C1608
+  C108   YR0_C1608      (  19.470,    5.138) ori   0 bottom 데칼 YR0_C1608
+  C109   YR0_C1608      (   3.357,    3.313) ori  90 bottom 데칼 YR0_C1608
+  C110   YR0_C1608      (  19.476,   18.468) ori   0 bottom 데칼 YR0_C1608
+  D107   YR0_SOD-123    (  18.843,    9.582) ori 270 bottom 데칼 YR0_SOD-123
+  LD05   YR0_LED-3528   (  18.484,    7.498) ori  90 top    데칼 YR0_LED-3528
+  LD06   YR0_LED-3528   (  11.951,   16.804) ori  90 top    데칼 YR0_LED-3528
+  LD07   YR0_LED-3528   (   5.416,   10.009) ori  90 top    데칼 YR0_LED-3528
+  LD08   YR0_LED-3528   (   6.845,   16.580) ori   0 top    데칼 YR0_LED-3528
+  LD09   YR0_LED-3528   (  16.408,   13.368) ori 270 top    데칼 YR0_LED-3528
+  LD10   YR0_LED-3528   (  13.902,    3.873) ori  90 top    데칼 YR0_LED-3528
+  LD11   YR0_LED-3528   (   5.802,    3.673) ori  90 top    데칼 YR0_LED-3528
+  LD12   YR0_LED-3528   (   9.925,   10.850) ori  90 top    데칼 YR0_LED-3528
+  Q105   YR0_SOT23_N1   (  10.875,   14.850) ori 180 bottom 데칼 YR0_SOT23_N1
+  Q106   YR0_SOT23_N1   (   6.375,   11.600) ori  90 bottom 데칼 YR0_SOT23_N1
+  Q107   YR0_SOT23_N1   (  15.208,   11.767) ori 270 bottom 데칼 YR0_SOT23_N1
+  Q108   YR0_SOT23_N1   (  10.833,    6.142) ori   0 bottom 데칼 YR0_SOT23_N1
+  Q109   YR0_SOT23_N1   (  15.333,    7.642) ori 270 bottom 데칼 YR0_SOT23_N1
+  Q110   YR0_SOT23_N1   (   6.416,    7.559) ori  90 bottom 데칼 YR0_SOT23_N1
+  Q111   YR0_SOT23_N1   (   6.345,   15.630) ori  90 bottom 데칼 YR0_SOT23_N1
+  Q112   YR0_SOT23_N1   (  15.408,   15.818) ori 270 bottom 데칼 YR0_SOT23_N1
+  Q113   YR0_SOT23_N1   (  14.852,    3.373) ori   0 bottom 데칼 YR0_SOT23_N1
+  Q114   YR0_SOT23_N1   (   6.752,    3.173) ori   0 bottom 데칼 YR0_SOT23_N1
+  Q115   YR0_SOT23_N1   (  10.875,   10.350) ori   0 bottom 데칼 YR0_SOT23_N1
+  R111   YR0_R1608      (  18.664,    2.503) ori   0 bottom 데칼 YR0_R1608
+  R112   YR0_R1608      (   2.547,   19.131) ori 180 bottom 데칼 YR0_R1608
+  TP01   YR0_TP-0.7     (   3.060,    6.678) ori   0 bottom 데칼 YR0_TP-0.7
+
+[배선 9개, Via 6개]
+  N15921059  Q110.C  → LD07.K  꺾임 3, Via 1
+  N15928567  Q112.C  → LD09.K  꺾임 3, Via 1
+  N16256924  LD11.K  → Q114.C  꺾임 3, Via 1
+  N16272376  Q115.C  → LD12.K  꺾임 3, Via 1
+  N16288244  Q111.C  → LD08.K  꺾임 3, Via 1
+  N16291841  Q113.C  → LD10.K  꺾임 3, Via 1
+  N15736334  R112.1  → Q105.B  꺾임 3, Via 0
+  N15689403  R111.1  → C102.1  꺾임 3, Via 0
+  IG1+       TP01.1  → C101.1  꺾임 5, Via 0
+
+[오류 163]
+  CN01: 데칼 KH1800028-21 정보 없음 → 배치·배선 제외 (PADS export 를 --library= 로 주세요)
+  QA01: 데칼 YR0_SOT363 정보 없음 → 배치·배선 제외 (PADS export 를 --library= 로 주세요)
+  QA02: 데칼 YR0_SOT363 정보 없음 → 배치·배선 제외 (PADS export 를 --library= 로 주세요)
+  QA03: 데칼 YR0_SOT363 정보 없음 → 배치·배선 제외 (PADS export 를 --library= 로 주세요)
+  QA04: 데칼 YR0_SOT363 정보 없음 → 배치·배선 제외 (PADS export 를 --library= 로 주세요)
+  QA05: 데칼 YR0_SOT363 정보 없음 → 배치·배선 제외 (PADS export 를 --library= 로 주세요)
+  QA6: 데칼 YR0_SOT363 정보 없음 → 배치·배선 제외 (PADS export 를 --library= 로 주세요)
+  R123: 데칼 YR0_R1632 정보 없음 → 배치·배선 제외 (PADS export 를 --library= 로 주세요)
+  R125: 데칼 YR0_R1632 정보 없음 → 배치·배선 제외 (PADS export 를 --library= 로 주세요)
+  R127: 데칼 YR0_R1632 정보 없음 → 배치·배선 제외 (PADS export 를 --library= 로 주세요)
+  R129: 데칼 YR0_R1632 정보 없음 → 배치·배선 제외 (PADS export 를 --library= 로 주세요)
+  R147: 데칼 YR0_R1632 정보 없음 → 배치·배선 제외 (PADS export 를 --library= 로 주세요)
+  R148: 데칼 YR0_R1632 정보 없음 → 배치·배선 제외 (PADS export 를 --library= 로 주세요)
+  R149: 데칼 YR0_R1632 정보 없음 → 배치·배선 제외 (PADS export 를 --library= 로 주세요)
+  R150: 데칼 YR0_R1632 정보 없음 → 배치·배선 제외 (PADS export 를 --library= 로 주세요)
+  R168: 데칼 YR0_R1632 정보 없음 → 배치·배선 제외 (PADS export 를 --library= 로 주세요)
+  R172: 데칼 YR0_R1632 정보 없음 → 배치·배선 제외 (PADS export 를 --library= 로 주세요)
+  R177: 데칼 YR0_R1632 정보 없음 → 배치·배선 제외 (PADS export 를 --library= 로 주세요)
+  R181: 데칼 YR0_R1632 정보 없음 → 배치·배선 제외 (PADS export 를 --library= 로 주세요)
+  R118: 배치 공간을 찾지 못함 (rules.place_search_mm 를 늘리세요)
+  R120: 배치 공간을 찾지 못함 (rules.place_search_mm 를 늘리세요)
+  R121: 배치 공간을 찾지 못함 (rules.place_search_mm 를 늘리세요)
+  R122: 배치 공간을 찾지 못함 (rules.place_search_mm 를 늘리세요)
+  R141: 배치 공간을 찾지 못함 (rules.place_search_mm 를 늘리세요)
+  R142: 배치 공간을 찾지 못함 (rules.place_search_mm 를 늘리세요)
+  R143: 배치 공간을 찾지 못함 (rules.place_search_mm 를 늘리세요)
+  R144: 배치 공간을 찾지 못함 (rules.place_search_mm 를 늘리세요)
+  R159: 배치 공간을 찾지 못함 (rules.place_search_mm 를 늘리세요)
+  R160: 배치 공간을 찾지 못함 (rules.place_search_mm 를 늘리세요)
+  R161: 배치 공간을 찾지 못함 (rules.place_search_mm 를 늘리세요)
+  R162: 배치 공간을 찾지 못함 (rules.place_search_mm 를 늘리세요)
+  R163: 배치 공간을 찾지 못함 (rules.place_search_mm 를 늘리세요)
+  R164: 배치 공간을 찾지 못함 (rules.place_search_mm 를 늘리세요)
+  R165: 배치 공간을 찾지 못함 (rules.place_search_mm 를 늘리세요)
+  R166: 배치 공간을 찾지 못함 (rules.place_search_mm 를 늘리세요)
+  R171: 배치 공간을 찾지 못함 (rules.place_search_mm 를 늘리세요)
+  R175: 배치 공간을 찾지 못함 (rules.place_search_mm 를 늘리세요)
+  R176: 배치 공간을 찾지 못함 (rules.place_search_mm 를 늘리세요)
+  R180: 배치 공간을 찾지 못함 (rules.place_search_mm 를 늘리세요)
+  R183: 배치 공간을 찾지 못함 (rules.place_search_mm 를 늘리세요)
+  R184: 배치 공간을 찾지 못함 (rules.place_search_mm 를 늘리세요)
+  R185: 배치 공간을 찾지 못함 (rules.place_search_mm 를 늘리세요)
+  R106: 배치 공간을 찾지 못함 (rules.place_search_mm 를 늘리세요)
+  R107: 배치 공간을 찾지 못함 (rules.place_search_mm 를 늘리세요)
+  R108: 배치 공간을 찾지 못함 (rules.place_search_mm 를 늘리세요)
+  R114: 배치 공간을 찾지 못함 (rules.place_search_mm 를 늘리세요)
+  R109: 배치 공간을 찾지 못함 (rules.place_search_mm 를 늘리세요)
+  R116: 배치 공간을 찾지 못함 (rules.place_search_mm 를 늘리세요)
+  R110: 배치 공간을 찾지 못함 (rules.place_search_mm 를 늘리세요)
+  R117: 배치 공간을 찾지 못함 (rules.place_search_mm 를 늘리세요)
+  R113: 배치 공간을 찾지 못함 (rules.place_search_mm 를 늘리세요)
+  R119: 배치 공간을 찾지 못함 (rules.place_search_mm 를 늘리세요)
+  R155: 배치 공간을 찾지 못함 (rules.place_search_mm 를 늘리세요)
+  R156: 배치 공간을 찾지 못함 (rules.place_search_mm 를 늘리세요)
+  R157: 배치 공간을 찾지 못함 (rules.place_search_mm 를 늘리세요)
+  R158: 배치 공간을 찾지 못함 (rules.place_search_mm 를 늘리세요)
+  R174: 배치 공간을 찾지 못함 (rules.place_search_mm 를 늘리세요)
+  Q103: 배치 공간을 찾지 못함 (rules.place_search_mm 를 늘리세요)
+  R103: 배치 공간을 찾지 못함 (rules.place_search_mm 를 늘리세요)
+  D101: 배치 공간을 찾지 못함 (rules.place_search_mm 를 늘리세요)
+  R105: 배치 공간을 찾지 못함 (rules.place_search_mm 를 늘리세요)
+  D105: 배치 공간을 찾지 못함 (rules.place_search_mm 를 늘리세요)
+  D104: 배치 공간을 찾지 못함 (rules.place_search_mm 를 늘리세요)
+  R151: 배치 공간을 찾지 못함 (rules.place_search_mm 를 늘리세요)
+  R152: 배치 공간을 찾지 못함 (rules.place_search_mm 를 늘리세요)
+  R153: 배치 공간을 찾지 못함 (rules.place_search_mm 를 늘리세요)
+  R154: 배치 공간을 찾지 못함 (rules.place_search_mm 를 늘리세요)
+  D102: 배치 공간을 찾지 못함 (rules.place_search_mm 를 늘리세요)
+  D106: 배치 공간을 찾지 못함 (rules.place_search_mm 를 늘리세요)
+  R173: 배치 공간을 찾지 못함 (rules.place_search_mm 를 늘리세요)
+  R182: 배치 공간을 찾지 못함 (rules.place_search_mm 를 늘리세요)
+  Q101: 배치 공간을 찾지 못함 (rules.place_search_mm 를 늘리세요)
+  R101: 배치 공간을 찾지 못함 (rules.place_search_mm 를 늘리세요)
+  Q102: 배치 공간을 찾지 못함 (rules.place_search_mm 를 늘리세요)
+  R102: 배치 공간을 찾지 못함 (rules.place_search_mm 를 늘리세요)
+  Q104: 배치 공간을 찾지 못함 (rules.place_search_mm 를 늘리세요)
+  R104: 배치 공간을 찾지 못함 (rules.place_search_mm 를 늘리세요)
+  R167: 배치 공간을 찾지 못함 (rules.place_search_mm 를 늘리세요)
+  R115: 배치 공간을 찾지 못함 (rules.place_search_mm 를 늘리세요)
+  D103: 배치 공간을 찾지 못함 (rules.place_search_mm 를 늘리세요)
+  R124: 배치 공간을 찾지 못함 (rules.place_search_mm 를 늘리세요)
+  R126: 배치 공간을 찾지 못함 (rules.place_search_mm 를 늘리세요)
+  R128: 배치 공간을 찾지 못함 (rules.place_search_mm 를 늘리세요)
+  R130: 배치 공간을 찾지 못함 (rules.place_search_mm 를 늘리세요)
+  R169: 배치 공간을 찾지 못함 (rules.place_search_mm 를 늘리세요)
+  R178: 배치 공간을 찾지 못함 (rules.place_search_mm 를 늘리세요)
+  R135: 배치 공간을 찾지 못함 (rules.place_search_mm 를 늘리세요)
+  R136: 배치 공간을 찾지 못함 (rules.place_search_mm 를 늘리세요)
+  R137: 배치 공간을 찾지 못함 (rules.place_search_mm 를 늘리세요)
+  R138: 배치 공간을 찾지 못함 (rules.place_search_mm 를 늘리세요)
+  R170: 배치 공간을 찾지 못함 (rules.place_search_mm 를 늘리세요)
+  R179: 배치 공간을 찾지 못함 (rules.place_search_mm 를 늘리세요)
+  LD04: 배치 공간을 찾지 못함 (rules.place_search_mm 를 늘리세요)
+  LD03: 배치 공간을 찾지 못함 (rules.place_search_mm 를 늘리세요)
+  LD02: 배치 공간을 찾지 못함 (rules.place_search_mm 를 늘리세요)
+  LD01: 배치 공간을 찾지 못함 (rules.place_search_mm 를 늘리세요)
+  TP02: 배치 공간을 찾지 못함 (rules.place_search_mm 를 늘리세요)
+  TP03: 배치 공간을 찾지 못함 (rules.place_search_mm 를 늘리세요)
+  TP04: 배치 공간을 찾지 못함 (rules.place_search_mm 를 늘리세요)
+  TP05: 배치 공간을 찾지 못함 (rules.place_search_mm 를 늘리세요)
+  TP06: 배치 공간을 찾지 못함 (rules.place_search_mm 를 늘리세요)
+  TP07: 배치 공간을 찾지 못함 (rules.place_search_mm 를 늘리세요)
+  TP08: 배치 공간을 찾지 못함 (rules.place_search_mm 를 늘리세요)
+  TP09: 배치 공간을 찾지 못함 (rules.place_search_mm 를 늘리세요)
+  TP10: 배치 공간을 찾지 못함 (rules.place_search_mm 를 늘리세요)
+  TP11: 배치 공간을 찾지 못함 (rules.place_search_mm 를 늘리세요)
+  TP12: 배치 공간을 찾지 못함 (rules.place_search_mm 를 늘리세요)
+  TP13: 배치 공간을 찾지 못함 (rules.place_search_mm 를 늘리세요)
+  TP14: 배치 공간을 찾지 못함 (rules.place_search_mm 를 늘리세요)
+  TP15: 배치 공간을 찾지 못함 (rules.place_search_mm 를 늘리세요)
+  TP16: 배치 공간을 찾지 못함 (rules.place_search_mm 를 늘리세요)
+  TP17: 배치 공간을 찾지 못함 (rules.place_search_mm 를 늘리세요)
+  TP18: 배치 공간을 찾지 못함 (rules.place_search_mm 를 늘리세요)
+  TP19: 배치 공간을 찾지 못함 (rules.place_search_mm 를 늘리세요)
+  TP20: 배치 공간을 찾지 못함 (rules.place_search_mm 를 늘리세요)
+  TP21: 배치 공간을 찾지 못함 (rules.place_search_mm 를 늘리세요)
+  TP22: 배치 공간을 찾지 못함 (rules.place_search_mm 를 늘리세요)
+  TP23: 배치 공간을 찾지 못함 (rules.place_search_mm 를 늘리세요)
+  TP24: 배치 공간을 찾지 못함 (rules.place_search_mm 를 늘리세요)
+  TP25: 배치 공간을 찾지 못함 (rules.place_search_mm 를 늘리세요)
+  TP26: 배치 공간을 찾지 못함 (rules.place_search_mm 를 늘리세요)
+  TP27: 배치 공간을 찾지 못함 (rules.place_search_mm 를 늘리세요)
+  TP30: 배치 공간을 찾지 못함 (rules.place_search_mm 를 늘리세요)
+  TP31: 배치 공간을 찾지 못함 (rules.place_search_mm 를 늘리세요)
+  TP32: 배치 공간을 찾지 못함 (rules.place_search_mm 를 늘리세요)
+  TP34: 배치 공간을 찾지 못함 (rules.place_search_mm 를 늘리세요)
+  TP36: 배치 공간을 찾지 못함 (rules.place_search_mm 를 늘리세요)
+  TP37: 배치 공간을 찾지 못함 (rules.place_search_mm 를 늘리세요)
+  TP38: 배치 공간을 찾지 못함 (rules.place_search_mm 를 늘리세요)
+  TP39: 배치 공간을 찾지 못함 (rules.place_search_mm 를 늘리세요)
+  TP42: 배치 공간을 찾지 못함 (rules.place_search_mm 를 늘리세요)
+  TP43: 배치 공간을 찾지 못함 (rules.place_search_mm 를 늘리세요)
+  TP44: 배치 공간을 찾지 못함 (rules.place_search_mm 를 늘리세요)
+  TP45: 배치 공간을 찾지 못함 (rules.place_search_mm 를 늘리세요)
+  TP48: 배치 공간을 찾지 못함 (rules.place_search_mm 를 늘리세요)
+  TP49: 배치 공간을 찾지 못함 (rules.place_search_mm 를 늘리세요)
+  TP50: 배치 공간을 찾지 못함 (rules.place_search_mm 를 늘리세요)
+  TP51: 배치 공간을 찾지 못함 (rules.place_search_mm 를 늘리세요)
+  TP52: 배치 공간을 찾지 못함 (rules.place_search_mm 를 늘리세요)
+  TP53: 배치 공간을 찾지 못함 (rules.place_search_mm 를 늘리세요)
+  TP54: 배치 공간을 찾지 못함 (rules.place_search_mm 를 늘리세요)
+  TP55: 배치 공간을 찾지 못함 (rules.place_search_mm 를 늘리세요)
+  TP56: 배치 공간을 찾지 못함 (rules.place_search_mm 를 늘리세요)
+  TP57: 배치 공간을 찾지 못함 (rules.place_search_mm 를 늘리세요)
+  TP58: 배치 공간을 찾지 못함 (rules.place_search_mm 를 늘리세요)
+  TP59: 배치 공간을 찾지 못함 (rules.place_search_mm 를 늘리세요)
+  TP60: 배치 공간을 찾지 못함 (rules.place_search_mm 를 늘리세요)
+  TP61: 배치 공간을 찾지 못함 (rules.place_search_mm 를 늘리세요)
+  TP62: 배치 공간을 찾지 못함 (rules.place_search_mm 를 늘리세요)
+  TP63: 배치 공간을 찾지 못함 (rules.place_search_mm 를 늘리세요)
+  TP64: 배치 공간을 찾지 못함 (rules.place_search_mm 를 늘리세요)
+  TP65: 배치 공간을 찾지 못함 (rules.place_search_mm 를 늘리세요)
+  TP66: 배치 공간을 찾지 못함 (rules.place_search_mm 를 늘리세요)
+  TP67: 배치 공간을 찾지 못함 (rules.place_search_mm 를 늘리세요)
+  TP68: 배치 공간을 찾지 못함 (rules.place_search_mm 를 늘리세요)
+  TP69: 배치 공간을 찾지 못함 (rules.place_search_mm 를 늘리세요)
+  TP70: 배치 공간을 찾지 못함 (rules.place_search_mm 를 늘리세요)
+  TP71: 배치 공간을 찾지 못함 (rules.place_search_mm 를 늘리세요)
+  TP72: 배치 공간을 찾지 못함 (rules.place_search_mm 를 늘리세요)
+  TP73: 배치 공간을 찾지 못함 (rules.place_search_mm 를 늘리세요)
+  TP75: 배치 공간을 찾지 못함 (rules.place_search_mm 를 늘리세요)
+  TP76: 배치 공간을 찾지 못함 (rules.place_search_mm 를 늘리세요)
+  Net 별 copper 영역 생성 실패: TopologyException: side location conflict at 4.3659999999999997 11.258999999999999. This can occur if the input geometry is invalid.

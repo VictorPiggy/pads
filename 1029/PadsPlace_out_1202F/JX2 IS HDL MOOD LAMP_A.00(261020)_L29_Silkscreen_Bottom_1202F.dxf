@@ -1,0 +1,6218 @@
+0
+SECTION
+2
+HEADER
+9
+$ACADVER
+1
+AC1009
+9
+$EXTMIN
+10
+0.000000
+20
+0.000000
+9
+$EXTMAX
+10
+20.329345
+20
+33.320068
+0
+ENDSEC
+0
+SECTION
+2
+TABLES
+0
+TABLE
+2
+LAYER
+70
+1
+0
+LAYER
+2
+Silkscreen Bottom
+70
+0
+62
+3
+6
+CONTINUOUS
+0
+ENDTAB
+0
+ENDSEC
+0
+SECTION
+2
+ENTITIES
+0
+POLYLINE
+8
+Silkscreen Bottom
+66
+1
+10
+0.000000
+20
+0.000000
+30
+0.000000
+70
+1
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+19.859305
+20
+0.336486
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+20.054744
+20
+0.496180
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+20.203976
+20
+0.699720
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+20.297496
+20
+0.934141
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+20.329345
+20
+1.184509
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+20.329345
+20
+31.884582
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+20.297496
+20
+32.134950
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+20.203976
+20
+32.369371
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+20.054744
+20
+32.572911
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+19.859305
+20
+32.732605
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+19.630108
+20
+32.838281
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+19.381775
+20
+32.883239
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+11.057190
+20
+33.320068
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+8.324488
+20
+33.176674
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+8.425305
+20
+33.320068
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+0.000000
+20
+33.320068
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+0.000000
+20
+32.519196
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+0.178874
+20
+32.348658
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+0.125369
+20
+32.275682
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+0.031849
+20
+32.041261
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+0.000000
+20
+31.790893
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+0.000000
+20
+1.780090
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+0.031849
+20
+1.529722
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+0.125369
+20
+1.295301
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+0.274601
+20
+1.091761
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+0.470040
+20
+0.932067
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+0.699237
+20
+0.826391
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+0.947632
+20
+0.781494
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+15.839172
+20
+0.000000
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+19.381753
+20
+0.185883
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+19.630108
+20
+0.230810
+30
+0.000000
+0
+SEQEND
+8
+Silkscreen Bottom
+0
+POLYLINE
+8
+Silkscreen Bottom
+66
+1
+10
+0.000000
+20
+0.000000
+30
+0.000000
+70
+1
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+20.004710
+20
+1.009856
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+20.029345
+20
+1.203514
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+20.029345
+20
+1.959155
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+19.429345
+20
+1.959155
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+19.429345
+20
+1.241524
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+19.419138
+20
+1.161288
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+19.410465
+20
+1.139546
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+19.396624
+20
+1.120668
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+19.378497
+20
+1.105857
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+19.357240
+20
+1.096056
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+19.277653
+20
+1.081659
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+15.839176
+20
+0.901238
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+10.164672
+20
+1.199031
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+10.164672
+20
+0.598205
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+15.839173
+20
+0.300413
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+19.347053
+20
+0.484475
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+19.539152
+20
+0.519225
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+19.699036
+20
+0.592943
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+19.835371
+20
+0.704343
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+19.939472
+20
+0.846329
+30
+0.000000
+0
+SEQEND
+8
+Silkscreen Bottom
+0
+POLYLINE
+8
+Silkscreen Bottom
+66
+1
+10
+0.000000
+20
+0.000000
+30
+0.000000
+70
+1
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+19.429345
+20
+29.959155
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+19.429345
+20
+3.360913
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+20.029345
+20
+3.360913
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+20.029345
+20
+29.959155
+30
+0.000000
+0
+SEQEND
+8
+Silkscreen Bottom
+0
+POLYLINE
+8
+Silkscreen Bottom
+66
+1
+10
+0.000000
+20
+0.000000
+30
+0.000000
+70
+1
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+20.004710
+20
+32.059235
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+19.939472
+20
+32.222762
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+19.835371
+20
+32.364748
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+19.699036
+20
+32.476148
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+19.539133
+20
+32.549874
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+19.347054
+20
+32.584648
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+11.057190
+20
+33.019655
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+10.164672
+20
+32.972822
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+10.164672
+20
+32.371996
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+11.057189
+20
+32.418830
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+19.277612
+20
+31.987467
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+19.357183
+20
+31.973061
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+19.378497
+20
+31.963234
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+19.396624
+20
+31.948423
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+19.410465
+20
+31.929545
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+19.419138
+20
+31.907803
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+19.429345
+20
+31.827567
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+19.429345
+20
+31.360913
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+20.029345
+20
+31.360913
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+20.029345
+20
+31.865577
+30
+0.000000
+0
+SEQEND
+8
+Silkscreen Bottom
+0
+POLYLINE
+8
+Silkscreen Bottom
+66
+1
+10
+0.000000
+20
+0.000000
+30
+0.000000
+70
+1
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+1.051670
+20
+1.677273
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+0.972045
+20
+1.691665
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+0.950848
+20
+1.701438
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+0.932721
+20
+1.716249
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+0.918880
+20
+1.735127
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+0.910207
+20
+1.756869
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+0.900000
+20
+1.837105
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+0.900000
+20
+1.959155
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+0.300000
+20
+1.959155
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+0.300000
+20
+1.799095
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+0.324635
+20
+1.605437
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+0.389873
+20
+1.441910
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+0.493974
+20
+1.299924
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+0.630309
+20
+1.188524
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+0.790173
+20
+1.114816
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+0.982311
+20
+1.080087
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+10.164672
+20
+0.598205
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+10.164672
+20
+1.199031
+30
+0.000000
+0
+SEQEND
+8
+Silkscreen Bottom
+0
+POLYLINE
+8
+Silkscreen Bottom
+66
+1
+10
+0.000000
+20
+0.000000
+30
+0.000000
+70
+1
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+8.340209
+20
+32.877086
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+8.311055
+20
+32.876975
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+8.282028
+20
+32.879694
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+8.253402
+20
+32.885217
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+8.225448
+20
+32.893494
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+8.198429
+20
+32.904444
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+8.172600
+20
+32.917965
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+8.148206
+20
+32.933930
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+8.125476
+20
+32.952187
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+8.104626
+20
+32.972564
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+8.085853
+20
+32.994869
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+8.068681
+20
+33.020068
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+0.300000
+20
+33.020068
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+0.300000
+20
+32.647672
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+0.385886
+20
+32.565788
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+0.405771
+20
+32.544917
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+0.423560
+20
+32.522234
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+0.439090
+20
+32.497948
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+0.452217
+20
+32.472283
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+0.462821
+20
+32.445477
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+0.470802
+20
+32.417778
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+0.476089
+20
+32.389439
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+0.478631
+20
+32.360725
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+0.478405
+20
+32.331899
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+0.475414
+20
+32.303228
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+0.469684
+20
+32.274976
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+0.461270
+20
+32.247404
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+0.450248
+20
+32.220768
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+0.436721
+20
+32.195312
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+0.389873
+20
+32.129073
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+0.324635
+20
+31.965546
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+0.300000
+20
+31.771888
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+0.300000
+20
+3.360913
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+0.900000
+20
+3.360913
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+0.900000
+20
+31.733878
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+0.910207
+20
+31.814114
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+0.920979
+20
+31.841117
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+0.952415
+20
+31.888620
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+0.992997
+20
+31.964988
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+1.026063
+20
+32.044897
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+1.051306
+20
+32.127612
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+1.068494
+20
+32.212367
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+1.077468
+20
+32.298381
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+1.078145
+20
+32.384859
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+1.075028
+20
+32.420068
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+7.838998
+20
+32.420068
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+7.868824
+20
+32.400549
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+7.946310
+20
+32.359985
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+8.027367
+20
+32.327133
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+8.111231
+20
+32.302305
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+8.197108
+20
+32.285734
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+8.284188
+20
+32.277576
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+8.371649
+20
+32.277910
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+10.164672
+20
+32.371996
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+10.164672
+20
+32.972822
+30
+0.000000
+0
+SEQEND
+8
+Silkscreen Bottom
+0
+POLYLINE
+8
+Silkscreen Bottom
+66
+1
+10
+0.000000
+20
+0.000000
+30
+0.000000
+70
+1
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+18.828491
+20
+3.060913
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+18.828491
+20
+2.259155
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+20.309345
+20
+2.259155
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+20.309345
+20
+3.060913
+30
+0.000000
+0
+SEQEND
+8
+Silkscreen Bottom
+0
+POLYLINE
+8
+Silkscreen Bottom
+66
+1
+10
+0.000000
+20
+0.000000
+30
+0.000000
+70
+1
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+1.500915
+20
+2.259155
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+1.500915
+20
+3.060913
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+0.020000
+20
+3.060913
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+0.020000
+20
+2.259155
+30
+0.000000
+0
+SEQEND
+8
+Silkscreen Bottom
+0
+POLYLINE
+8
+Silkscreen Bottom
+66
+1
+10
+0.000000
+20
+0.000000
+30
+0.000000
+70
+1
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+18.828491
+20
+31.060913
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+18.828491
+20
+30.259155
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+20.309345
+20
+30.259155
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+20.309345
+20
+31.060913
+30
+0.000000
+0
+SEQEND
+8
+Silkscreen Bottom
+0
+POLYLINE
+8
+Silkscreen Bottom
+66
+1
+10
+0.000000
+20
+0.000000
+30
+0.000000
+70
+1
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+20.261252
+20
+12.560528
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+9.311240
+20
+12.560528
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+9.311240
+20
+20.760576
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+20.261252
+20
+20.760576
+30
+0.000000
+0
+SEQEND
+8
+Silkscreen Bottom
+0
+POLYLINE
+8
+Silkscreen Bottom
+66
+1
+10
+0.000000
+20
+0.000000
+30
+0.000000
+70
+1
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+15.169345
+20
+21.265000
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+15.169345
+20
+19.345000
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+19.769345
+20
+19.345000
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+19.769345
+20
+21.265000
+30
+0.000000
+0
+SEQEND
+8
+Silkscreen Bottom
+0
+POLYLINE
+8
+Silkscreen Bottom
+66
+1
+10
+0.000000
+20
+0.000000
+30
+0.000000
+70
+1
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+15.169345
+20
+13.995000
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+15.169345
+20
+12.075000
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+19.769345
+20
+12.075000
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+19.769345
+20
+13.995000
+30
+0.000000
+0
+SEQEND
+8
+Silkscreen Bottom
+0
+POLYLINE
+8
+Silkscreen Bottom
+66
+1
+10
+0.000000
+20
+0.000000
+30
+0.000000
+70
+1
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+8.719345
+20
+18.220000
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+8.719345
+20
+17.120000
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+11.819345
+20
+17.120000
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+11.819345
+20
+18.220000
+30
+0.000000
+0
+SEQEND
+8
+Silkscreen Bottom
+0
+POLYLINE
+8
+Silkscreen Bottom
+66
+1
+10
+0.000000
+20
+0.000000
+30
+0.000000
+70
+1
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+8.719345
+20
+16.220000
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+8.719345
+20
+15.120000
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+11.819345
+20
+15.120000
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+11.819345
+20
+16.220000
+30
+0.000000
+0
+SEQEND
+8
+Silkscreen Bottom
+0
+POLYLINE
+8
+Silkscreen Bottom
+66
+1
+10
+0.000000
+20
+0.000000
+30
+0.000000
+70
+1
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+13.719345
+20
+16.670000
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+13.730763
+20
+16.612597
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+13.763279
+20
+16.563934
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+13.811942
+20
+16.531418
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+13.869345
+20
+16.520000
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+13.926748
+20
+16.531418
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+13.975411
+20
+16.563934
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+14.007927
+20
+16.612597
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+14.019345
+20
+16.670000
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+14.007927
+20
+16.727403
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+13.975411
+20
+16.776066
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+13.926748
+20
+16.808582
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+13.869345
+20
+16.820000
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+13.811942
+20
+16.808582
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+13.763279
+20
+16.776066
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+13.730763
+20
+16.727403
+30
+0.000000
+0
+SEQEND
+8
+Silkscreen Bottom
+0
+POLYLINE
+8
+Silkscreen Bottom
+66
+1
+10
+0.000000
+20
+0.000000
+30
+0.000000
+70
+1
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+3.314709
+20
+22.409973
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+3.314709
+20
+25.909973
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+8.664709
+20
+25.909973
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+8.664709
+20
+22.409973
+30
+0.000000
+0
+SEQEND
+8
+Silkscreen Bottom
+0
+POLYLINE
+8
+Silkscreen Bottom
+66
+1
+10
+0.000000
+20
+0.000000
+30
+0.000000
+70
+1
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+7.914709
+20
+22.709973
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+7.914709
+20
+25.609973
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+6.614709
+20
+25.609973
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+6.614709
+20
+22.709973
+30
+0.000000
+0
+SEQEND
+8
+Silkscreen Bottom
+0
+POLYLINE
+8
+Silkscreen Bottom
+66
+1
+10
+0.000000
+20
+0.000000
+30
+0.000000
+70
+1
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+4.914709
+20
+22.709973
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+4.914709
+20
+25.609973
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+3.614709
+20
+25.609973
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+3.614709
+20
+22.709973
+30
+0.000000
+0
+SEQEND
+8
+Silkscreen Bottom
+0
+POLYLINE
+8
+Silkscreen Bottom
+66
+1
+10
+0.000000
+20
+0.000000
+30
+0.000000
+70
+1
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+5.614709
+20
+24.159973
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+5.626127
+20
+24.102570
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+5.658643
+20
+24.053907
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+5.707306
+20
+24.021391
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+5.764709
+20
+24.009973
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+5.822112
+20
+24.021391
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+5.870775
+20
+24.053907
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+5.903291
+20
+24.102570
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+5.914709
+20
+24.159973
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+5.903291
+20
+24.217376
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+5.870775
+20
+24.266039
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+5.822112
+20
+24.298555
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+5.764709
+20
+24.309973
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+5.707306
+20
+24.298555
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+5.658643
+20
+24.266039
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+5.626127
+20
+24.217376
+30
+0.000000
+0
+SEQEND
+8
+Silkscreen Bottom
+0
+POLYLINE
+8
+Silkscreen Bottom
+66
+1
+10
+0.000000
+20
+0.000000
+30
+0.000000
+70
+1
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+9.379345
+20
+19.350000
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+7.479345
+20
+19.350000
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+7.479345
+20
+15.950000
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+9.379345
+20
+15.950000
+30
+0.000000
+0
+SEQEND
+8
+Silkscreen Bottom
+0
+POLYLINE
+8
+Silkscreen Bottom
+66
+1
+10
+0.000000
+20
+0.000000
+30
+0.000000
+70
+1
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+9.154345
+20
+16.150000
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+7.704345
+20
+16.150000
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+7.704345
+20
+17.250000
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+9.154345
+20
+17.250000
+30
+0.000000
+0
+SEQEND
+8
+Silkscreen Bottom
+0
+POLYLINE
+8
+Silkscreen Bottom
+66
+1
+10
+0.000000
+20
+0.000000
+30
+0.000000
+70
+1
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+9.154345
+20
+18.050000
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+7.704345
+20
+18.050000
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+7.704345
+20
+19.150000
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+9.154345
+20
+19.150000
+30
+0.000000
+0
+SEQEND
+8
+Silkscreen Bottom
+0
+POLYLINE
+8
+Silkscreen Bottom
+66
+1
+10
+0.000000
+20
+0.000000
+30
+0.000000
+70
+1
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+8.279345
+20
+17.650000
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+8.290763
+20
+17.592597
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+8.323279
+20
+17.543934
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+8.371942
+20
+17.511418
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+8.429345
+20
+17.500000
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+8.486748
+20
+17.511418
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+8.535411
+20
+17.543934
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+8.567927
+20
+17.592597
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+8.579345
+20
+17.650000
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+8.567927
+20
+17.707403
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+8.535411
+20
+17.756066
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+8.486748
+20
+17.788582
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+8.429345
+20
+17.800000
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+8.371942
+20
+17.788582
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+8.323279
+20
+17.756066
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+8.290763
+20
+17.707403
+30
+0.000000
+0
+SEQEND
+8
+Silkscreen Bottom
+0
+POLYLINE
+8
+Silkscreen Bottom
+66
+1
+10
+0.000000
+20
+0.000000
+30
+0.000000
+70
+1
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+7.029345
+20
+16.650000
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+7.029345
+20
+18.650000
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+2.329345
+20
+18.650000
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+2.329345
+20
+16.650000
+30
+0.000000
+0
+SEQEND
+8
+Silkscreen Bottom
+0
+POLYLINE
+8
+Silkscreen Bottom
+66
+1
+10
+0.000000
+20
+0.000000
+30
+0.000000
+70
+1
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+2.759345
+20
+16.975000
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+2.759345
+20
+18.325000
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+3.859345
+20
+18.325000
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+3.859345
+20
+16.975000
+30
+0.000000
+0
+SEQEND
+8
+Silkscreen Bottom
+0
+POLYLINE
+8
+Silkscreen Bottom
+66
+1
+10
+0.000000
+20
+0.000000
+30
+0.000000
+70
+1
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+5.999345
+20
+16.975000
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+5.999345
+20
+18.325000
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+7.099345
+20
+18.325000
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+7.099345
+20
+16.975000
+30
+0.000000
+0
+SEQEND
+8
+Silkscreen Bottom
+0
+POLYLINE
+8
+Silkscreen Bottom
+66
+1
+10
+0.000000
+20
+0.000000
+30
+0.000000
+70
+1
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+4.779345
+20
+17.650000
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+4.790763
+20
+17.592597
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+4.823279
+20
+17.543934
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+4.871942
+20
+17.511418
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+4.929345
+20
+17.500000
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+4.986748
+20
+17.511418
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+5.035411
+20
+17.543934
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+5.067927
+20
+17.592597
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+5.079345
+20
+17.650000
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+5.067927
+20
+17.707403
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+5.035411
+20
+17.756066
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+4.986748
+20
+17.788582
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+4.929345
+20
+17.800000
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+4.871942
+20
+17.788582
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+4.823279
+20
+17.756066
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+4.790763
+20
+17.707403
+30
+0.000000
+0
+SEQEND
+8
+Silkscreen Bottom
+0
+POLYLINE
+8
+Silkscreen Bottom
+66
+1
+10
+0.000000
+20
+0.000000
+30
+0.000000
+70
+1
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+7.879345
+20
+21.280000
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+9.679345
+20
+21.280000
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+9.679345
+20
+25.950000
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+7.879345
+20
+25.950000
+30
+0.000000
+0
+SEQEND
+8
+Silkscreen Bottom
+0
+POLYLINE
+8
+Silkscreen Bottom
+66
+1
+10
+0.000000
+20
+0.000000
+30
+0.000000
+70
+1
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+8.179345
+20
+25.450000
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+9.379345
+20
+25.450000
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+9.379345
+20
+24.700000
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+8.179345
+20
+24.700000
+30
+0.000000
+0
+SEQEND
+8
+Silkscreen Bottom
+0
+POLYLINE
+8
+Silkscreen Bottom
+66
+1
+10
+0.000000
+20
+0.000000
+30
+0.000000
+70
+1
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+8.179345
+20
+22.100000
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+9.379345
+20
+22.100000
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+9.379345
+20
+21.350000
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+8.179345
+20
+21.350000
+30
+0.000000
+0
+SEQEND
+8
+Silkscreen Bottom
+0
+POLYLINE
+8
+Silkscreen Bottom
+66
+1
+10
+0.000000
+20
+0.000000
+30
+0.000000
+70
+1
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+8.629345
+20
+23.400000
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+8.640763
+20
+23.342597
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+8.673279
+20
+23.293934
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+8.721942
+20
+23.261418
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+8.779345
+20
+23.250000
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+8.836748
+20
+23.261418
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+8.885411
+20
+23.293934
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+8.917927
+20
+23.342597
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+8.929345
+20
+23.400000
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+8.917927
+20
+23.457403
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+8.885411
+20
+23.506066
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+8.836748
+20
+23.538582
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+8.779345
+20
+23.550000
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+8.721942
+20
+23.538582
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+8.673279
+20
+23.506066
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+8.640763
+20
+23.457403
+30
+0.000000
+0
+SEQEND
+8
+Silkscreen Bottom
+0
+POLYLINE
+8
+Silkscreen Bottom
+66
+1
+10
+0.000000
+20
+0.000000
+30
+0.000000
+70
+1
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+4.479345
+20
+23.550000
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+2.179345
+20
+23.550000
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+2.179345
+20
+18.950000
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+4.479345
+20
+18.950000
+30
+0.000000
+0
+SEQEND
+8
+Silkscreen Bottom
+0
+POLYLINE
+8
+Silkscreen Bottom
+66
+1
+10
+0.000000
+20
+0.000000
+30
+0.000000
+70
+1
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+4.204345
+20
+19.250000
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+2.454345
+20
+19.250000
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+2.454345
+20
+20.450000
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+4.204345
+20
+20.450000
+30
+0.000000
+0
+SEQEND
+8
+Silkscreen Bottom
+0
+POLYLINE
+8
+Silkscreen Bottom
+66
+1
+10
+0.000000
+20
+0.000000
+30
+0.000000
+70
+1
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+4.204345
+20
+22.050000
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+2.454345
+20
+22.050000
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+2.454345
+20
+23.250000
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+4.204345
+20
+23.250000
+30
+0.000000
+0
+SEQEND
+8
+Silkscreen Bottom
+0
+POLYLINE
+8
+Silkscreen Bottom
+66
+1
+10
+0.000000
+20
+0.000000
+30
+0.000000
+70
+1
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+3.179345
+20
+21.250000
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+3.190763
+20
+21.192597
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+3.223279
+20
+21.143934
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+3.271942
+20
+21.111418
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+3.329345
+20
+21.100000
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+3.386748
+20
+21.111418
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+3.435411
+20
+21.143934
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+3.467927
+20
+21.192597
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+3.479345
+20
+21.250000
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+3.467927
+20
+21.307403
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+3.435411
+20
+21.356066
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+3.386748
+20
+21.388582
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+3.329345
+20
+21.400000
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+3.271942
+20
+21.388582
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+3.223279
+20
+21.356066
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+3.190763
+20
+21.307403
+30
+0.000000
+0
+SEQEND
+8
+Silkscreen Bottom
+0
+POLYLINE
+8
+Silkscreen Bottom
+66
+1
+10
+0.000000
+20
+0.000000
+30
+0.000000
+70
+1
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+7.029345
+20
+23.500000
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+4.729345
+20
+23.500000
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+4.729345
+20
+18.900000
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+7.029345
+20
+18.900000
+30
+0.000000
+0
+SEQEND
+8
+Silkscreen Bottom
+0
+POLYLINE
+8
+Silkscreen Bottom
+66
+1
+10
+0.000000
+20
+0.000000
+30
+0.000000
+70
+1
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+6.754345
+20
+19.200000
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+5.004345
+20
+19.200000
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+5.004345
+20
+20.400000
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+6.754345
+20
+20.400000
+30
+0.000000
+0
+SEQEND
+8
+Silkscreen Bottom
+0
+POLYLINE
+8
+Silkscreen Bottom
+66
+1
+10
+0.000000
+20
+0.000000
+30
+0.000000
+70
+1
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+6.754345
+20
+22.000000
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+5.004345
+20
+22.000000
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+5.004345
+20
+23.200000
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+6.754345
+20
+23.200000
+30
+0.000000
+0
+SEQEND
+8
+Silkscreen Bottom
+0
+POLYLINE
+8
+Silkscreen Bottom
+66
+1
+10
+0.000000
+20
+0.000000
+30
+0.000000
+70
+1
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+5.729345
+20
+21.200000
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+5.740763
+20
+21.142597
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+5.773279
+20
+21.093934
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+5.821942
+20
+21.061418
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+5.879345
+20
+21.050000
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+5.936748
+20
+21.061418
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+5.985411
+20
+21.093934
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+6.017927
+20
+21.142597
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+6.029345
+20
+21.200000
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+6.017927
+20
+21.257403
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+5.985411
+20
+21.306066
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+5.936748
+20
+21.338582
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+5.879345
+20
+21.350000
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+5.821942
+20
+21.338582
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+5.773279
+20
+21.306066
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+5.740763
+20
+21.257403
+30
+0.000000
+0
+SEQEND
+8
+Silkscreen Bottom
+0
+POLYLINE
+8
+Silkscreen Bottom
+66
+1
+10
+0.000000
+20
+0.000000
+30
+0.000000
+70
+1
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+3.029345
+20
+26.150000
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+3.029345
+20
+23.850000
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+7.629345
+20
+23.850000
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+7.629345
+20
+26.150000
+30
+0.000000
+0
+SEQEND
+8
+Silkscreen Bottom
+0
+POLYLINE
+8
+Silkscreen Bottom
+66
+1
+10
+0.000000
+20
+0.000000
+30
+0.000000
+70
+1
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+7.329345
+20
+25.875000
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+7.329345
+20
+24.125000
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+6.129345
+20
+24.125000
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+6.129345
+20
+25.875000
+30
+0.000000
+0
+SEQEND
+8
+Silkscreen Bottom
+0
+POLYLINE
+8
+Silkscreen Bottom
+66
+1
+10
+0.000000
+20
+0.000000
+30
+0.000000
+70
+1
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+4.529345
+20
+25.875000
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+4.529345
+20
+24.125000
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+3.329345
+20
+24.125000
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+3.329345
+20
+25.875000
+30
+0.000000
+0
+SEQEND
+8
+Silkscreen Bottom
+0
+POLYLINE
+8
+Silkscreen Bottom
+66
+1
+10
+0.000000
+20
+0.000000
+30
+0.000000
+70
+1
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+5.179345
+20
+25.000000
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+5.190763
+20
+24.942597
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+5.223279
+20
+24.893934
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+5.271942
+20
+24.861418
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+5.329345
+20
+24.850000
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+5.386748
+20
+24.861418
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+5.435411
+20
+24.893934
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+5.467927
+20
+24.942597
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+5.479345
+20
+25.000000
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+5.467927
+20
+25.057403
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+5.435411
+20
+25.106066
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+5.386748
+20
+25.138582
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+5.329345
+20
+25.150000
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+5.271942
+20
+25.138582
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+5.223279
+20
+25.106066
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+5.190763
+20
+25.057403
+30
+0.000000
+0
+SEQEND
+8
+Silkscreen Bottom
+0
+POLYLINE
+8
+Silkscreen Bottom
+66
+1
+10
+0.000000
+20
+0.000000
+30
+0.000000
+70
+1
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+10.879345
+20
+17.750000
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+10.879345
+20
+17.750000
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+9.779345
+20
+17.750000
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+9.779345
+20
+17.750000
+30
+0.000000
+0
+SEQEND
+8
+Silkscreen Bottom
+0
+POLYLINE
+8
+Silkscreen Bottom
+66
+1
+10
+0.000000
+20
+0.000000
+30
+0.000000
+70
+1
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+10.679345
+20
+17.400000
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+10.679345
+20
+18.100000
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+9.979345
+20
+18.100000
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+9.979345
+20
+17.400000
+30
+0.000000
+0
+SEQEND
+8
+Silkscreen Bottom
+0
+POLYLINE
+8
+Silkscreen Bottom
+66
+1
+10
+0.000000
+20
+0.000000
+30
+0.000000
+70
+1
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+10.179345
+20
+17.750000
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+10.190763
+20
+17.692597
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+10.223279
+20
+17.643934
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+10.271942
+20
+17.611418
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+10.329345
+20
+17.600000
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+10.386748
+20
+17.611418
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+10.435411
+20
+17.643934
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+10.467927
+20
+17.692597
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+10.479345
+20
+17.750000
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+10.467927
+20
+17.807403
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+10.435411
+20
+17.856066
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+10.386748
+20
+17.888582
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+10.329345
+20
+17.900000
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+10.271942
+20
+17.888582
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+10.223279
+20
+17.856066
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+10.190763
+20
+17.807403
+30
+0.000000
+0
+SEQEND
+8
+Silkscreen Bottom
+0
+POLYLINE
+8
+Silkscreen Bottom
+66
+1
+10
+0.000000
+20
+0.000000
+30
+0.000000
+70
+1
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+3.879345
+20
+15.750000
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+3.879345
+20
+15.750000
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+2.779345
+20
+15.750000
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+2.779345
+20
+15.750000
+30
+0.000000
+0
+SEQEND
+8
+Silkscreen Bottom
+0
+POLYLINE
+8
+Silkscreen Bottom
+66
+1
+10
+0.000000
+20
+0.000000
+30
+0.000000
+70
+1
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+3.679345
+20
+15.400000
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+3.679345
+20
+16.100000
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+2.979345
+20
+16.100000
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+2.979345
+20
+15.400000
+30
+0.000000
+0
+SEQEND
+8
+Silkscreen Bottom
+0
+POLYLINE
+8
+Silkscreen Bottom
+66
+1
+10
+0.000000
+20
+0.000000
+30
+0.000000
+70
+1
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+3.179345
+20
+15.750000
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+3.190763
+20
+15.692597
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+3.223279
+20
+15.643934
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+3.271942
+20
+15.611418
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+3.329345
+20
+15.600000
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+3.386748
+20
+15.611418
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+3.435411
+20
+15.643934
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+3.467927
+20
+15.692597
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+3.479345
+20
+15.750000
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+3.467927
+20
+15.807403
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+3.435411
+20
+15.856066
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+3.386748
+20
+15.888582
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+3.329345
+20
+15.900000
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+3.271942
+20
+15.888582
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+3.223279
+20
+15.856066
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+3.190763
+20
+15.807403
+30
+0.000000
+0
+SEQEND
+8
+Silkscreen Bottom
+0
+POLYLINE
+8
+Silkscreen Bottom
+66
+1
+10
+0.000000
+20
+0.000000
+30
+0.000000
+70
+1
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+11.129345
+20
+25.000000
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+11.129345
+20
+25.000000
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+10.029345
+20
+25.000000
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+10.029345
+20
+25.000000
+30
+0.000000
+0
+SEQEND
+8
+Silkscreen Bottom
+0
+POLYLINE
+8
+Silkscreen Bottom
+66
+1
+10
+0.000000
+20
+0.000000
+30
+0.000000
+70
+1
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+10.929345
+20
+24.650000
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+10.929345
+20
+25.350000
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+10.229345
+20
+25.350000
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+10.229345
+20
+24.650000
+30
+0.000000
+0
+SEQEND
+8
+Silkscreen Bottom
+0
+POLYLINE
+8
+Silkscreen Bottom
+66
+1
+10
+0.000000
+20
+0.000000
+30
+0.000000
+70
+1
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+10.429345
+20
+25.000000
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+10.440763
+20
+24.942597
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+10.473279
+20
+24.893934
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+10.521942
+20
+24.861418
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+10.579345
+20
+24.850000
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+10.636748
+20
+24.861418
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+10.685411
+20
+24.893934
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+10.717927
+20
+24.942597
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+10.729345
+20
+25.000000
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+10.717927
+20
+25.057403
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+10.685411
+20
+25.106066
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+10.636748
+20
+25.138582
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+10.579345
+20
+25.150000
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+10.521942
+20
+25.138582
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+10.473279
+20
+25.106066
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+10.440763
+20
+25.057403
+30
+0.000000
+0
+SEQEND
+8
+Silkscreen Bottom
+0
+POLYLINE
+8
+Silkscreen Bottom
+66
+1
+10
+0.000000
+20
+0.000000
+30
+0.000000
+70
+1
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+2.679345
+20
+24.600000
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+2.679345
+20
+24.600000
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+1.579345
+20
+24.600000
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+1.579345
+20
+24.600000
+30
+0.000000
+0
+SEQEND
+8
+Silkscreen Bottom
+0
+POLYLINE
+8
+Silkscreen Bottom
+66
+1
+10
+0.000000
+20
+0.000000
+30
+0.000000
+70
+1
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+2.479345
+20
+24.250000
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+2.479345
+20
+24.950000
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+1.779345
+20
+24.950000
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+1.779345
+20
+24.250000
+30
+0.000000
+0
+SEQEND
+8
+Silkscreen Bottom
+0
+POLYLINE
+8
+Silkscreen Bottom
+66
+1
+10
+0.000000
+20
+0.000000
+30
+0.000000
+70
+1
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+1.979345
+20
+24.600000
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+1.990763
+20
+24.542597
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+2.023279
+20
+24.493934
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+2.071942
+20
+24.461418
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+2.129345
+20
+24.450000
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+2.186748
+20
+24.461418
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+2.235411
+20
+24.493934
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+2.267927
+20
+24.542597
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+2.279345
+20
+24.600000
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+2.267927
+20
+24.657403
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+2.235411
+20
+24.706066
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+2.186748
+20
+24.738582
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+2.129345
+20
+24.750000
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+2.071942
+20
+24.738582
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+2.023279
+20
+24.706066
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+1.990763
+20
+24.657403
+30
+0.000000
+0
+SEQEND
+8
+Silkscreen Bottom
+0
+POLYLINE
+8
+Silkscreen Bottom
+66
+1
+10
+0.000000
+20
+0.000000
+30
+0.000000
+70
+1
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+10.879345
+20
+15.750000
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+10.879345
+20
+15.750000
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+9.779345
+20
+15.750000
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+9.779345
+20
+15.750000
+30
+0.000000
+0
+SEQEND
+8
+Silkscreen Bottom
+0
+POLYLINE
+8
+Silkscreen Bottom
+66
+1
+10
+0.000000
+20
+0.000000
+30
+0.000000
+70
+1
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+10.679345
+20
+15.400000
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+10.679345
+20
+16.100000
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+9.979345
+20
+16.100000
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+9.979345
+20
+15.400000
+30
+0.000000
+0
+SEQEND
+8
+Silkscreen Bottom
+0
+POLYLINE
+8
+Silkscreen Bottom
+66
+1
+10
+0.000000
+20
+0.000000
+30
+0.000000
+70
+1
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+10.179345
+20
+15.750000
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+10.190763
+20
+15.692597
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+10.223279
+20
+15.643934
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+10.271942
+20
+15.611418
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+10.329345
+20
+15.600000
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+10.386748
+20
+15.611418
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+10.435411
+20
+15.643934
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+10.467927
+20
+15.692597
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+10.479345
+20
+15.750000
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+10.467927
+20
+15.807403
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+10.435411
+20
+15.856066
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+10.386748
+20
+15.888582
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+10.329345
+20
+15.900000
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+10.271942
+20
+15.888582
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+10.223279
+20
+15.856066
+30
+0.000000
+0
+VERTEX
+8
+Silkscreen Bottom
+10
+10.190763
+20
+15.807403
+30
+0.000000
+0
+SEQEND
+8
+Silkscreen Bottom
+0
+ENDSEC
+0
+EOF

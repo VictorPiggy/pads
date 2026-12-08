@@ -1,0 +1,111 @@
+(ExpressProject ""
+  (ProjectVersion "19981106")
+  (ProjectType "PCB")
+  (Folder "Design Resources"
+    (Folder "Library")
+    (File ".\jx2 is hdl mood lamp_a.00(261020).dsn"
+      (Type "Schematic Design"))
+    (BuildFileAddedOrDeleted "x")
+    (CompileFileAddedOrDeleted "x")
+    (Netlist_TAB "8")
+    (OTHER_Part_Value "{Value}")
+    (OTHER_Netlist_File "C:\Users\PRO\Desktop\pads\1120\ttt.asc")
+    (OTHER_Netlist_File2 "JX2 IS HDL MOOD LAMP_A.00(261020).CMP")
+    (OTHER_View_Output "FALSE")
+    (OTHER_View_Output2 "FALSE")
+    (OTHER_Formatter "orPadspcb64.dll")
+    (OTHER_PCB_Footprint "{PCB Footprint}")
+    (OTHER_Switch0 "FALSE")
+    (OTHER_Switch1 "FALSE")
+    (OTHER_Switch2 "FALSE")
+    (OTHER_Switch3 "FALSE")
+    (OTHER_Switch4 "FALSE")
+    (OTHER_Switch5 "FALSE")
+    (OTHER_Switch6 "FALSE")
+    (NoModify)
+    (DRC_Scope "0")
+    (DRC_Action "0")
+    (DRC_Create_Warnings "FALSE")
+    (DRC_View_Output "FALSE")
+    (DRC_Preserved_Waived "FALSE")
+    (DRC_Run_Electrical_Rules "TRUE")
+    (DRC_Run_Physical_Rules "FALSE")
+    (DRC_Report_File
+       "C:\USERS\PRO\DESKTOP\PADS\1029\JX2 IS HDL MOOD LAMP_A.00(261020).DRC")
+    (DRC_Check_Ports "FALSE")
+    (DRC_Check_Off-Page_Connectors "FALSE")
+    (DRC_Report_Ports_and_Off-page_Connectors "FALSE")
+    (DRC_SDT_Compatibility "FALSE")
+    (DRC_Report_Off-grid_Objects "FALSE")
+    (DRC_Check_Unconnected_Nets "TRUE")
+    (DRC_Check_for_Misleading_TAP "FALSE")
+    (DRC_Report_Netnames "FALSE")
+    (DRC_Check_Single_Node_Nets "TRUE")
+    (DRC_Run_Electrical_Custom_DRC "FALSE")
+    (DRC_Check_No_Driving_Source "TRUE")
+    (DRC_Check_Duplicate_NetNames "TRUE")
+    (DRC_Check_Floating_Pins "TRUE")
+    (DRC_Check_Physical_Power_Pins_Visibility "TRUE")
+    (DRC_Check_PCB_Footprint_Property "TRUE")
+    (DRC_Check_Normal_Convert_View_Sync "TRUE")
+    (DRC_Check_Incorrect_PinGroup_Assignment "TRUE")
+    (DRC_Check_High_Speed_Props_Syntax "TRUE")
+    (DRC_Check_Missing_Pin_Numbers "TRUE")
+    (DRC_Check_Device_With_No_Pins "TRUE")
+    (DRC_Check_Power_Ground_Short "TRUE")
+    (DRC_Identical_References "TRUE")
+    (DRC_Type_Mismatch "TRUE")
+    (DRC_Visible_Power_pins "FALSE")
+    (DRC_Report_Unused_Part_Packages "TRUE")
+    (DRC_Check_Name_Prop_For_HierBlocks "TRUE")
+    (DRC_Run_Physical_Custom_DRC "FALSE"))
+  (Folder "Outputs"
+    (File ".\jx2 is hdl mood lamp_a.00(261020).asc"
+      (Type "Report"))
+    (File "..\1119\test.net"
+      (Type "Report"))
+    (File "..\1119\test.asc"
+      (Type "Report"))
+    (File ".\jx2 is hdl mood lamp_a.00(261020).drc"
+      (Type "Report"))
+    (File "..\1119\test1.asc"
+      (Type "Report"))
+    (File "..\1119\test2.asc"
+      (Type "Report"))
+    (File "..\1120\ttt.net"
+      (Type "Report"))
+    (File "..\1120\ttt.asc"
+      (Type "Report")))
+  (Folder "Referenced Projects")
+  (PartMRUSelector)
+  (MPSSessionName "PRO")
+  (ISPCBBASICLICENSE "false")
+  (GlobalState
+    (FileView
+      (Path "Design Resources")
+      (Path "Design Resources"
+         "c:\users\pro\desktop\pads\1029\jx2 is hdl mood lamp_a.00(261020).dsn")
+      (Path "Design Resources"
+         "c:\users\pro\desktop\pads\1029\jx2 is hdl mood lamp_a.00(261020).dsn"
+         "Local Control Unit V2.2")
+      (Path "Outputs")
+      (Select "Design Resources"
+         "c:\users\pro\desktop\pads\1029\jx2 is hdl mood lamp_a.00(261020).dsn"
+         "Local Control Unit V2.2"))
+    (HierarchyView)
+    (Doc
+      (Type "COrCapturePMDoc")
+      (Frame
+        (Placement "44 0 1 -1 -1 -8 -31 0 1082 0 663"))
+      (Tab 0))
+    (Doc
+      (Type "COrSchematicDoc")
+      (Frame
+        (Placement "44 0 1 -1 -1 -8 -31 78 1662 78 635")
+        (Scroll "0 170")
+        (Zoom "200")
+        (Occurrence "/"))
+      (Path
+         "C:\USERS\PRO\DESKTOP\PADS\1029\JX2 IS HDL MOOD LAMP_A.00(261020).DSN")
+      (Schematic "Local Control Unit V2.2")
+      (Page "IS HDL MOOD LAMP"))))

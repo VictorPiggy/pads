@@ -1,0 +1,50 @@
+(ExpressProject ""
+  (ProjectVersion "19981106")
+  (Folder "Design Resources"
+    (Folder "Library")
+    (File ".\tk1 armrest mood lamp 1.00(241127).dsn"
+      (Type "Schematic Design"))
+    (BuildFileAddedOrDeleted "x")
+    (CompileFileAddedOrDeleted "x")
+    (Netlist_TAB "8")
+    (OTHER_Part_Value "{Value}")
+    (OTHER_Netlist_File "C:\Users\PRO\Desktop\pads\1125\tete.asc")
+    (OTHER_Netlist_File2 "TK1 ARMREST MOOD LAMP 1.00(241127).CMP")
+    (OTHER_View_Output "FALSE")
+    (OTHER_View_Output2 "FALSE")
+    (OTHER_Formatter "orpads2k64.dll")
+    (OTHER_PCB_Footprint "{PCB Footprint}")
+    (OTHER_Switch0 "FALSE")
+    (OTHER_Switch1 "FALSE")
+    (OTHER_Switch2 "FALSE")
+    (OTHER_Switch3 "FALSE")
+    (OTHER_Switch4 "FALSE")
+    (OTHER_Switch5 "FALSE")
+    (OTHER_Switch6 "FALSE")
+    (NoModify))
+  (Folder "Outputs"
+    (File ".\tk1 armrest mood lamp 1.00(241127).asc"
+      (Type "Report"))
+    (File ".\ttest"
+      (Type "Report"))
+    (File "..\tete.asc"
+      (Type "Report")))
+  (Folder "Referenced Projects")
+  (ISPCBBASICLICENSE "false")
+  (PartMRUSelector)
+  (MPSSessionName "PRO")
+  (GlobalState
+    (FileView
+      (Path "Design Resources")
+      (Path "Design Resources" ".\tk1 armrest mood lamp 1.00(241127).dsn")
+      (Path "Design Resources" ".\tk1 armrest mood lamp 1.00(241127).dsn"
+         "Local Control Unit V2.2")
+      (Path "Outputs")
+      (Select "Design Resources" ".\tk1 armrest mood lamp 1.00(241127).dsn"
+         "Local Control Unit V2.2" "TK1 ARMREST UPR GARNISH"))
+    (HierarchyView)
+    (Doc
+      (Type "COrCapturePMDoc")
+      (Frame
+        (Placement "44 0 1 -1 -1 -8 -31 0 200 0 408"))
+      (Tab 0))))

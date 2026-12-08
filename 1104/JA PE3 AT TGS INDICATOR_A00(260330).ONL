@@ -1,0 +1,991 @@
+(PCB "JA PE3 AT TGS INDICATOR_A00(260330)"
+ (description
+  (timeStamp "2026 11 04 00 53 29")
+  (program "CAPTURE.EXE" (Version "17.2-2016"))
+  (source "Original data from OrCAD/CAPTURE schematic")
+  (title "")
+  (date "Friday, April 10, 2026")
+  (document "C:\\USERS\\PRO\\DESKTOP\\PADS\\1104\\JA PE3 AT TGS INDICATOR_A00(260330).DSN")
+  (revision "A.00")
+  (organization "")
+  (address1 "")
+  (address2 "")
+  (address3 "")
+  (address4 "")
+  (partvaluecombine "{Value}")
+  (pcbfootprintcombine "{PCB Footprint}"))
+ (structure )
+ (placement
+  (component R
+   (place R130
+    (property 
+     (timestamp 00F86EC9)
+     ("Source Package" R)
+     (Value "2.2K(1632)")
+     ("PCB Footprint" YR0_R1632)))
+   (place R131
+    (property 
+     (timestamp 00F8983C)
+     ("Source Package" R)
+     (Value "2.2K(1632)")
+     ("PCB Footprint" YR0_R1632)))
+   (place R132
+    (property 
+     (timestamp 00F8984C)
+     ("Source Package" R)
+     (Value "2.2K(1632)")
+     ("PCB Footprint" YR0_R1632)))
+   (place R133
+    (property 
+     (timestamp 00F8985C)
+     ("Source Package" R)
+     (Value "2.2K(1632)")
+     ("PCB Footprint" YR0_R1632)))
+   (place R101
+    (property 
+     (timestamp 00EF67CB)
+     ("Source Package" R)
+     (Value 47K)
+     ("PCB Footprint" YR0_R1608)))
+   (place R134
+    (property 
+     (timestamp 00F89980)
+     ("Source Package" R)
+     (Value "2.2K(1632)")
+     ("PCB Footprint" YR0_R1632)))
+   (place R102
+    (property 
+     (timestamp 00EE9B22)
+     ("Source Package" R)
+     (Value 47K)
+     ("PCB Footprint" YR0_R1608)))
+   (place R135
+    (property 
+     (timestamp 00F8A9F6)
+     ("Source Package" R)
+     (Value 1.5K/1632)
+     ("PCB Footprint" YR0_R1632)))
+   (place R136
+    (property 
+     (timestamp 00F8AA10)
+     ("Source Package" R)
+     (Value 1.5K/1632)
+     ("PCB Footprint" YR0_R1632)))
+   (place R104
+    (property 
+     (timestamp 00F6F0F0)
+     ("Source Package" R)
+     (Value 47K)
+     ("PCB Footprint" YR0_R1608)))
+   (place R137
+    (property 
+     (timestamp 00F8BA00)
+     ("Source Package" R)
+     (Value 0)
+     ("PCB Footprint" YR0_R1608)))
+   (place R105
+    (property 
+     (timestamp 00EF66D3)
+     ("Source Package" R)
+     (Value 180K)
+     ("PCB Footprint" YR0_R1608)))
+   (place R106
+    (property 
+     (timestamp 00EF67BB)
+     ("Source Package" R)
+     (Value 10K)
+     ("PCB Footprint" YR0_R1608)))
+   (place R107
+    (property 
+     (timestamp 00EF6755)
+     ("Source Package" R)
+     (Value 100K)
+     ("PCB Footprint" YR0_R1608)))
+   (place R108
+    (property 
+     (timestamp 00EE8CB1)
+     ("Source Package" R)
+     (Value 10K)
+     ("PCB Footprint" YR0_R1608)))
+   (place R109
+    (property 
+     (timestamp 00F6F126)
+     ("Source Package" R)
+     (Value 10K)
+     ("PCB Footprint" YR0_R1608)))
+   (place R110
+    (property 
+     (timestamp 00EE8C3D)
+     ("Source Package" R)
+     (Value 10K)
+     ("PCB Footprint" YR0_R1608)))
+   (place R111
+    (property 
+     (timestamp 00EF6745)
+     ("Source Package" R)
+     (Value 68K)
+     ("PCB Footprint" YR0_R1608)))
+   (place R112
+    (property 
+     (timestamp 00EF6765)
+     ("Source Package" R)
+     (Value 68K)
+     ("PCB Footprint" YR0_R1608)))
+   (place R113
+    (property 
+     (timestamp 00F6F13A)
+     ("Source Package" R)
+     (Value 10K)
+     ("PCB Footprint" YR0_R1608)))
+   (place R114
+    (property 
+     (timestamp 00F6F1C0)
+     ("Source Package" R)
+     (Value 15k)
+     ("PCB Footprint" YR0_R1608)))
+   (place R115
+    (property 
+     (timestamp 00F72FAF)
+     ("Source Package" R)
+     (Value 15k)
+     ("PCB Footprint" YR0_R1608)))
+   (place R116
+    (property 
+     (timestamp 00EE8C73)
+     ("Source Package" R)
+     (Value 22K)
+     ("PCB Footprint" YR0_R1608)))
+   (place R117
+    (property 
+     (timestamp 00F6F178)
+     ("Source Package" R)
+     (Value 22K)
+     ("PCB Footprint" YR0_R1608)))
+   (place R118
+    (property 
+     (timestamp 00EE8C03)
+     ("Source Package" R)
+     (Value 22K)
+     ("PCB Footprint" YR0_R1608)))
+   (place R119
+    (property 
+     (timestamp 00EE8C8B)
+     ("Source Package" R)
+     (Value 4.7K)
+     ("PCB Footprint" YR0_R1608)))
+   (place R120
+    (property 
+     (timestamp 00F70F40)
+     ("Source Package" R)
+     (Value 22K)
+     ("PCB Footprint" YR0_R1608)))
+   (place R121
+    (property 
+     (timestamp 00F6F1E2)
+     ("Source Package" R)
+     (Value 4.7K)
+     ("PCB Footprint" YR0_R1608)))
+   (place R122
+    (property 
+     (timestamp 00EE8C13)
+     ("Source Package" R)
+     (Value 4.7K)
+     ("PCB Footprint" YR0_R1608)))
+   (place R123
+    (property 
+     (timestamp 00F6F206)
+     ("Source Package" R)
+     (Value 4.7K)
+     ("PCB Footprint" YR0_R1608)))
+   (place R127
+    (property 
+     (timestamp 00F78B3A)
+     ("Source Package" R)
+     (Value "2.2K(1632)")
+     ("PCB Footprint" YR0_R1632)))
+   (place R128
+    (property 
+     (timestamp 00F78B5A)
+     ("Source Package" R)
+     (Value "2.2K(1632)")
+     ("PCB Footprint" YR0_R1632))))
+  (component CON4_23
+   (place CN11
+    (property 
+     (timestamp 00F723ED)
+     ("Source Package" CON4_23)
+     (Value "KH1800087-21")
+     ("PCB Footprint" YR0_kH1800087))))
+  (component NPN_4
+   (place Q109
+    (property 
+     (timestamp 00F6F1D2)
+     ("Source Package" NPN_4)
+     (Value "MMBT2222A-Q1")
+     ("PCB Footprint" YR0_SOT23_N1))))
+  (component LED_1
+   (place LD11
+    (property 
+     (timestamp 00F78BB6)
+     ("Source Package" LED_1)
+     (Value "IWS-L3512-PW-CK32(Neutral White)")
+     ("PCB Footprint" "YR0_LED-3528")))
+   (place LD12
+    (property 
+     (timestamp 00F78BC6)
+     ("Source Package" LED_1)
+     (Value "IWS-L3512-PW-CK32(Neutral White)")
+     ("PCB Footprint" "YR0_LED-3528")))
+   (place LD13
+    (property 
+     (timestamp 00F86EEF)
+     ("Source Package" LED_1)
+     (Value "IWS-L3512-PW-CK32(Neutral White)")
+     ("PCB Footprint" "YR0_LED-3528")))
+   (place LD14
+    (property 
+     (timestamp 00F898AE)
+     ("Source Package" LED_1)
+     (Value "IWS-L3512-PW-CK32(Neutral White)")
+     ("PCB Footprint" "YR0_LED-3528")))
+   (place LD15
+    (property 
+     (timestamp 00F898BE)
+     ("Source Package" LED_1)
+     (Value "IWS-L3512-PW-CK32(Neutral White)")
+     ("PCB Footprint" "YR0_LED-3528")))
+   (place LD16
+    (property 
+     (timestamp 00F898CE)
+     ("Source Package" LED_1)
+     (Value "IWS-L3512-PW-CK32(Neutral White)")
+     ("PCB Footprint" "YR0_LED-3528")))
+   (place LD17
+    (property 
+     (timestamp 00F899A6)
+     ("Source Package" LED_1)
+     (Value "IWS-L3512-PW-CK32(Neutral White)")
+     ("PCB Footprint" "YR0_LED-3528"))))
+  (component 2N1132A_1
+   (place Q101
+    (property 
+     (timestamp 00EF67E1)
+     ("Source Package" 2N1132A_1)
+     (Value "MMBT2907A-Q1")
+     ("PCB Footprint" YR0_SOT23_N1)))
+   (place Q102
+    (property 
+     (timestamp 00EE8C5B)
+     ("Source Package" 2N1132A_1)
+     (Value "MMBT2907A-Q1")
+     ("PCB Footprint" YR0_SOT23_N1)))
+   (place Q104
+    (property 
+     (timestamp 00F6F0E0)
+     ("Source Package" 2N1132A_1)
+     (Value "MMBT2907A-Q1")
+     ("PCB Footprint" YR0_SOT23_N1))))
+  (component NPN_1
+   (place Q105
+    (property 
+     (timestamp 00EF67A3)
+     ("Source Package" NPN_1)
+     (Value "MMBT2222A-Q1")
+     ("PCB Footprint" YR0_SOT23_N1)))
+   (place Q106
+    (property 
+     (timestamp 00F6F18A)
+     ("Source Package" NPN_1)
+     (Value "MMBT2222A-Q1")
+     ("PCB Footprint" YR0_SOT23_N1)))
+   (place Q107
+    (property 
+     (timestamp 00EE8C9D)
+     ("Source Package" NPN_1)
+     (Value "MMBT2222A-Q1")
+     ("PCB Footprint" YR0_SOT23_N1)))
+   (place Q108
+    (property 
+     (timestamp 00EE8C2D)
+     ("Source Package" NPN_1)
+     (Value "MMBT2222A-Q1")
+     ("PCB Footprint" YR0_SOT23_N1))))
+  (component "T POINT R_1"
+   (place TP39
+    (property 
+     (timestamp 00F8986C)
+     ("Source Package" "T POINT R_1")
+     (Value TP)
+     ("PCB Footprint" "YR0_TP-0.7")))
+   (place TP40
+    (property 
+     (timestamp 00F8987A)
+     ("Source Package" "T POINT R_1")
+     (Value TP)
+     ("PCB Footprint" "YR0_TP-0.7")))
+   (place TP41
+    (property 
+     (timestamp 00F89888)
+     ("Source Package" "T POINT R_1")
+     (Value TP)
+     ("PCB Footprint" "YR0_TP-0.7")))
+   (place TP42
+    (property 
+     (timestamp 00F89990)
+     ("Source Package" "T POINT R_1")
+     (Value TP)
+     ("PCB Footprint" "YR0_TP-0.7")))
+   (place TP11
+    (property 
+     (timestamp 00EE8D3F)
+     ("Source Package" "T POINT R_1")
+     (Value TP)
+     ("PCB Footprint" "YR0_TP-0.7")))
+   (place TP12
+    (property 
+     (timestamp 00EE8D35)
+     ("Source Package" "T POINT R_1")
+     (Value TP)
+     ("PCB Footprint" "YR0_TP-0.7")))
+   (place TP13
+    (property 
+     (timestamp 00EF671F)
+     ("Source Package" "T POINT R_1")
+     (Value TP)
+     ("PCB Footprint" "YR0_TP-0.7")))
+   (place TP14
+    (property 
+     (timestamp 00EE8DBB)
+     ("Source Package" "T POINT R_1")
+     (Value TP)
+     ("PCB Footprint" "YR0_TP-0.7")))
+   (place TP16
+    (property 
+     (timestamp 00F703B1)
+     ("Source Package" "T POINT R_1")
+     (Value TP)
+     ("PCB Footprint" "YR0_TP-0.7")))
+   (place TP17
+    (property 
+     (timestamp 00EF66FF)
+     ("Source Package" "T POINT R_1")
+     (Value TP)
+     ("PCB Footprint" "YR0_TP-0.7")))
+   (place TP18
+    (property 
+     (timestamp 00EF670D)
+     ("Source Package" "T POINT R_1")
+     (Value TP)
+     ("PCB Footprint" "YR0_TP-0.7")))
+   (place TP19
+    (property 
+     (timestamp 00EE8E5F)
+     ("Source Package" "T POINT R_1")
+     (Value TP)
+     ("PCB Footprint" "YR0_TP-0.7")))
+   (place TP21
+    (property 
+     (timestamp 00F6F100)
+     ("Source Package" "T POINT R_1")
+     (Value TP)
+     ("PCB Footprint" "YR0_TP-0.7")))
+   (place TP22
+    (property 
+     (timestamp 00EF66DF)
+     ("Source Package" "T POINT R_1")
+     (Value TP)
+     ("PCB Footprint" "YR0_TP-0.7")))
+   (place TP23
+    (property 
+     (timestamp 00EF66ED)
+     ("Source Package" "T POINT R_1")
+     (Value TP)
+     ("PCB Footprint" "YR0_TP-0.7")))
+   (place TP24
+    (property 
+     (timestamp 00EE8E49)
+     ("Source Package" "T POINT R_1")
+     (Value TP)
+     ("PCB Footprint" "YR0_TP-0.7")))
+   (place TP25
+    (property 
+     (timestamp 00F6F14A)
+     ("Source Package" "T POINT R_1")
+     (Value TP)
+     ("PCB Footprint" "YR0_TP-0.7")))
+   (place TP26
+    (property 
+     (timestamp 00EE8E2B)
+     ("Source Package" "T POINT R_1")
+     (Value TP)
+     ("PCB Footprint" "YR0_TP-0.7")))
+   (place TP27
+    (property 
+     (timestamp 00F6F15C)
+     ("Source Package" "T POINT R_1")
+     (Value TP)
+     ("PCB Footprint" "YR0_TP-0.7")))
+   (place TP28
+    (property 
+     (timestamp 00EE8E11)
+     ("Source Package" "T POINT R_1")
+     (Value TP)
+     ("PCB Footprint" "YR0_TP-0.7")))
+   (place TP29
+    (property 
+     (timestamp 00F6F166)
+     ("Source Package" "T POINT R_1")
+     (Value TP)
+     ("PCB Footprint" "YR0_TP-0.7")))
+   (place TP30
+    (property 
+     (timestamp 00F71315)
+     ("Source Package" "T POINT R_1")
+     (Value TP)
+     ("PCB Footprint" "YR0_TP-0.7")))
+   (place TP31
+    (property 
+     (timestamp 00F731AD)
+     ("Source Package" "T POINT R_1")
+     (Value TP)
+     ("PCB Footprint" "YR0_TP-0.7")))
+   (place TP32
+    (property 
+     (timestamp 00F735A3)
+     ("Source Package" "T POINT R_1")
+     (Value TP)
+     ("PCB Footprint" "YR0_TP-0.7")))
+   (place TP33
+    (property 
+     (timestamp 00EE8DE9)
+     ("Source Package" "T POINT R_1")
+     (Value TP)
+     ("PCB Footprint" "YR0_TP-0.7")))
+   (place TP34
+    (property 
+     (timestamp 00F6F38F)
+     ("Source Package" "T POINT R_1")
+     (Value TP)
+     ("PCB Footprint" "YR0_TP-0.7")))
+   (place TP35
+    (property 
+     (timestamp 00F6F84B)
+     ("Source Package" "T POINT R_1")
+     (Value TP)
+     ("PCB Footprint" "YR0_TP-0.7")))
+   (place TP36
+    (property 
+     (timestamp 00F78C7E)
+     ("Source Package" "T POINT R_1")
+     (Value TP)
+     ("PCB Footprint" "YR0_TP-0.7")))
+   (place TP37
+    (property 
+     (timestamp 00F78C8C)
+     ("Source Package" "T POINT R_1")
+     (Value TP)
+     ("PCB Footprint" "YR0_TP-0.7")))
+   (place TP38
+    (property 
+     (timestamp 00F86ED9)
+     ("Source Package" "T POINT R_1")
+     (Value TP)
+     ("PCB Footprint" "YR0_TP-0.7"))))
+  (component DIODE_2
+   (place D101
+    (property 
+     (timestamp 00F6FD26)
+     ("Source Package" DIODE_2)
+     (Value "DSR1M-Q1")
+     ("PCB Footprint" "YR1_SOD-123F")))
+   (place D104
+    (property 
+     (timestamp 00F6FDFD)
+     ("Source Package" DIODE_2)
+     (Value "DSR1M-Q1")
+     ("PCB Footprint" "YR1_SOD-123F")))
+   (place D105
+    (property 
+     (timestamp 00F72F6C)
+     ("Source Package" DIODE_2)
+     (Value "DSR1M-Q1")
+     ("PCB Footprint" "YR1_SOD-123F")))
+   (place D106
+    (property 
+     (timestamp 00F72F52)
+     ("Source Package" DIODE_2)
+     (Value "DSR1M-Q1")
+     ("PCB Footprint" "YR1_SOD-123F")))
+   (place D107
+    (property 
+     (timestamp 00F6F81B)
+     ("Source Package" DIODE_2)
+     (Value "DSR1M-Q1")
+     ("PCB Footprint" "YR1_SOD-123F")))
+   (place D108
+    (property 
+     (timestamp 00F8B9C3)
+     ("Source Package" DIODE_2)
+     (Value NC)
+     ("PCB Footprint" "YR1_SOD-123F"))))
+  (component "CAPACITOR NON-POL"
+   (place C101
+    (property 
+     (timestamp 00EE8CC5)
+     ("Source Package" "CAPACITOR NON-POL")
+     (Value "103(OP)/2012")
+     ("PCB Footprint" YR0_C2012)))
+   (place C102
+    (property 
+     (timestamp 00EF6779)
+     ("Source Package" "CAPACITOR NON-POL")
+     (Value 4.7uF/2012)
+     ("PCB Footprint" YR0_C2012)))
+   (place C103
+    (property 
+     (timestamp 00EE8E39)
+     ("Source Package" "CAPACITOR NON-POL")
+     (Value "103(OP)/2012")
+     ("PCB Footprint" YR0_C2012)))
+   (place C104
+    (property 
+     (timestamp 00F73074)
+     ("Source Package" "CAPACITOR NON-POL")
+     (Value 103)
+     ("PCB Footprint" YR0_C1608)))
+   (place C105
+    (property 
+     (timestamp 00F6F83F)
+     ("Source Package" "CAPACITOR NON-POL")
+     (Value 103)
+     ("PCB Footprint" YR0_C1608)))))
+ (library
+  (image "T POINT R_1"
+   (property 
+    (sourcelib "C:\\DOCUMENTS AND SETTINGS\\ADMINISTRATOR\\바탕 화면\\윤진\\회로도\\DEBUG1.DSN"))
+   (pin 999 1
+    (property 
+     (pinname TP)
+     (pintype 4)
+     (Name TP)
+     (Number 1)
+     ("Swap Id" "-1")
+     (Type Passive)
+     ("Net Name" N16291940)
+     (Order 0)
+     ("Is No Connect" False))))
+  (image R
+   (property 
+    (sourcelib "C:\\PROGRAM FILES\\ORCAD\\CAPTURE\\LIBRARY\\DISCRETE.OLB"))
+   (pin 999 1
+    (property 
+     (pinname 1)
+     (pintype 4)
+     (Name 1)
+     (Number 1)
+     ("Swap Id" "-1")
+     (Type Passive)
+     ("Net Name" V_LED)
+     (Order 0)
+     ("Is No Connect" False)))
+   (pin 999 2
+    (property 
+     (pinname 2)
+     (pintype 4)
+     (Name 2)
+     (Number 2)
+     ("Swap Id" "-1")
+     (Type Passive)
+     ("Net Name" N16281297)
+     (Order 1)
+     ("Is No Connect" False))))
+  (image 2N1132A_1
+   (property 
+    (sourcelib "D:\\PADS PROJECTS\\1. ARTWORK\\(05) DE TGS INDICATOR\\DE_LHD\\REV 0.1_(YJ15A017)\\DE LHD TGS INDICATOR_REV0.1(150612).DSN"))
+   (pin 999 C
+    (property 
+     (pinname COLLECTOR)
+     (pintype 4)
+     (Name COLLECTOR)
+     (Number C)
+     ("Swap Id" "-1")
+     (Type Passive)
+     ("Net Name" IG)
+     (Order 0)
+     ("Is No Connect" False)))
+   (pin 999 B
+    (property 
+     (pinname BASE)
+     (pintype 0)
+     (Name BASE)
+     (Number B)
+     ("Swap Id" "-1")
+     (Type Input)
+     ("Net Name" N15689513)
+     (Order 1)
+     ("Is No Connect" False)))
+   (pin 999 E
+    (property 
+     (pinname EMITTER)
+     (pintype 4)
+     (Name EMITTER)
+     (Number E)
+     ("Swap Id" "-1")
+     (Type Passive)
+     ("Net Name" N15689581)
+     (Order 2)
+     ("Is No Connect" False))))
+  (image NPN_1
+   (property 
+    (sourcelib "D:\\PADS PROJECTS\\1. ARTWORK\\(05) DE TGS INDICATOR\\DE_LHD\\REV 0.1_(YJ15A017)\\DE LHD TGS INDICATOR_REV0.1(150612).DSN"))
+   (pin 999 B
+    (property 
+     (pinname 1)
+     (pintype 0)
+     (Name 1)
+     (Number B)
+     ("Swap Id" "-1")
+     (Type Input)
+     ("Net Name" N15736334)
+     (Order 0)
+     ("Is No Connect" False)))
+   (pin 999 E
+    (property 
+     (pinname 2)
+     (pintype 4)
+     (Name 2)
+     (Number E)
+     ("Swap Id" "-1")
+     (Type Passive)
+     ("Net Name" GND)
+     (Order 1)
+     ("Is No Connect" False)))
+   (pin 999 C
+    (property 
+     (pinname 3)
+     (pintype 4)
+     (Name 3)
+     (Number C)
+     ("Swap Id" "-1")
+     (Type Passive)
+     ("Net Name" N16017128)
+     (Order 2)
+     ("Is No Connect" False))))
+  (image NPN_4
+   (property 
+    (sourcelib "\\\\172.30.1.240\\개발1팀\\50000 회로 DATA\\20. RAW DATA\\개발진행\\(000)NX5\\에코플라스틱\\001. TGS\\대, 내외 자료\\참고_문\\250328\\NX5 TGS INDICATOR_A.00(250328).DSN"))
+   (pin 999 B
+    (property 
+     (pinname 1)
+     (pintype 0)
+     (Name 1)
+     (Number B)
+     ("Swap Id" "-1")
+     (Type Input)
+     ("Net Name" N16184219)
+     (Order 0)
+     ("Is No Connect" False)))
+   (pin 999 E
+    (property 
+     (pinname 2)
+     (pintype 4)
+     (Name 2)
+     (Number E)
+     ("Swap Id" "-1")
+     (Type Passive)
+     ("Net Name" GND)
+     (Order 1)
+     ("Is No Connect" False)))
+   (pin 999 C
+    (property 
+     (pinname 3)
+     (pintype 4)
+     (Name 3)
+     (Number C)
+     ("Swap Id" "-1")
+     (Type Passive)
+     ("Net Name" N16183660)
+     (Order 2)
+     ("Is No Connect" False))))
+  (image LED_1
+   (property 
+    (sourcelib "D:\\PADS PROJECTS\\1. ARTWORK\\(05) DE TGS INDICATOR\\DE_LHD\\REV 0.1_(YJ15A017)\\DE LHD TGS INDICATOR_REV0.1(150612).DSN"))
+   (pin 999 A
+    (property 
+     (pinname 1)
+     (pintype 4)
+     (Name 1)
+     (Number A)
+     ("Swap Id" "-1")
+     (Type Passive)
+     ("Net Name" N16223110)
+     (Order 0)
+     ("Is No Connect" False)))
+   (pin 999 K
+    (property 
+     (pinname 2)
+     (pintype 4)
+     (Name 2)
+     (Number K)
+     ("Swap Id" "-1")
+     (Type Passive)
+     ("Net Name" GND)
+     (Order 1)
+     ("Is No Connect" False))))
+  (image DIODE_2
+   (property 
+    (sourcelib "\\\\172.30.1.240\\개발1팀\\50000 회로 DATA\\20. RAW DATA\\개발진행\\(000)NX5\\에코플라스틱\\001. TGS\\대, 내외 자료\\참고_문\\250226\\NX5 TGS INDICATOR_A.00(250227).DSN"))
+   (pin 999 1
+    (property 
+     (pinname A)
+     (pintype 4)
+     (Name A)
+     (Number 1)
+     ("Swap Id" "-1")
+     (Type Passive)
+     ("Net Name" IG1+)
+     (Order 0)
+     ("Is No Connect" False)))
+   (pin 999 2
+    (property 
+     (pinname K)
+     (pintype 4)
+     (Name K)
+     (Number 2)
+     ("Swap Id" "-1")
+     (Type Passive)
+     ("Net Name" N15689581)
+     (Order 1)
+     ("Is No Connect" False))))
+  (image "CAPACITOR NON-POL"
+   (property 
+    (sourcelib C:\\ORCAD\\PV741\\1.OLB))
+   (pin 999 1
+    (property 
+     (pinname 1)
+     (pintype 4)
+     (Name 1)
+     ("Swap Id" "-1")
+     (Type Passive)
+     ("Net Name" IG1+)
+     (Order 0)
+     ("Is No Connect" False)))
+   (pin 999 2
+    (property 
+     (pinname 2)
+     (pintype 4)
+     (Name 2)
+     ("Swap Id" "-1")
+     (Type Passive)
+     ("Net Name" GND)
+     (Order 1)
+     ("Is No Connect" False))))
+  (image CON4_23
+   (property 
+    (sourcelib "\\\\172.30.1.240\\개발1팀\\50000 회로 DATA\\20. RAW DATA\\개발진행\\(27년 5월) JA PE3\\001. AMT\\REV 0.0_(YJ16A0XX)\\SCHEMATIC\\JA PE3 AMT TGS INDICATOR_A00(260303).DSN"))
+   (pin 999 4
+    (property 
+     (pinname "ILL-")
+     (pintype 4)
+     (Name "ILL-")
+     (Number 4)
+     ("Swap Id" "-1")
+     (Type Passive)
+     ("Net Name" "ILL-")
+     (Order 0)
+     ("Is No Connect" False)))
+   (pin 999 6
+    (property 
+     (pinname NC)
+     (pintype 4)
+     (Name NC)
+     (Number 6)
+     ("Swap Id" "-1")
+     (Type Passive)
+     (Order 1)
+     ("Is No Connect" False)))
+   (pin 999 3
+    (property 
+     (pinname DETENT)
+     (pintype 4)
+     (Name DETENT)
+     (Number 3)
+     ("Swap Id" "-1")
+     (Type Passive)
+     ("Net Name" DETENT)
+     (Order 2)
+     ("Is No Connect" False)))
+   (pin 999 2
+    (property 
+     (pinname ILL+)
+     (pintype 4)
+     (Name ILL+)
+     (Number 2)
+     ("Swap Id" "-1")
+     (Type Passive)
+     ("Net Name" ILL+)
+     (Order 3)
+     ("Is No Connect" False)))
+   (pin 999 1
+    (property 
+     (pinname IG1+)
+     (pintype 4)
+     (Name IG1+)
+     (Number 1)
+     ("Swap Id" "-1")
+     (Type Passive)
+     ("Net Name" IG1+)
+     (Order 4)
+     ("Is No Connect" False)))
+   (pin 999 5
+    (property 
+     (pinname GND)
+     (pintype 4)
+     (Name GND)
+     (Number 5)
+     ("Swap Id" "-1")
+     (Type Passive)
+     ("Net Name" GND)
+     (Order 5)
+     ("Is No Connect" False)))
+   (pin 999 7
+    (property 
+     (pinname GND)
+     (pintype 4)
+     (Name GND)
+     (Number 7)
+     ("Swap Id" "-1")
+     (Type Passive)
+     ("Net Name" GND)
+     (Order 6)
+     ("Is No Connect" False)))
+   (pin 999 8
+    (property 
+     (pinname GND)
+     (pintype 4)
+     (Name GND)
+     (Number 8)
+     ("Swap Id" "-1")
+     (Type Passive)
+     ("Net Name" GND)
+     (Order 7)
+     ("Is No Connect" False)))))
+ (network
+  (net DETENT
+    (property 
+     (nettype S))
+   (pins
+     CN11-3 D106-2 D105-2 C104-1 TP31-1))
+  (net GND
+    (property 
+     (nettype S))
+   (pins
+     C103-2 Q107-E R122-1 Q108-E R119-1 C101-2 R112-2 Q105-E R111-2
+     C102-2 Q109-E R121-1 R123-1 Q106-E C105-2 CN11-5 CN11-7 CN11-8
+     C104-2 LD11-K LD12-K LD13-K LD15-K LD14-K LD16-K LD17-K))
+  (net IG
+    (property 
+     (nettype S))
+   (pins
+     R110-2 Q102-E R102-2 TP13-1 Q101-C R113-2 R135-1 R136-1))
+  (net IG1+
+    (property 
+     (nettype S))
+   (pins
+     TP11-1 C101-1 D101-1 CN11-1))
+  (net IL
+    (property 
+     (nettype S))
+   (pins
+     R114-2 D104-2 R115-2 R137-1))
+  (net ILL+
+    (property 
+     (nettype S))
+   (pins
+     C103-1 D104-1 CN11-2 D108-1))
+  (net "ILL-"
+    (property 
+     (nettype S))
+   (pins
+     C105-1 TP35-1 D107-2 CN11-4))
+  (net N15634003
+   (pins
+     R108-1 Q107-C TP24-1))
+  (net N15689403
+   (pins
+     R105-1 R107-1 R111-1 C102-1 TP22-1))
+  (net N15689513
+   (pins
+     R106-2 R101-2 Q101-B TP18-1))
+  (net N15689581
+   (pins
+     R105-2 R101-1 Q101-E TP12-1 D101-2 D108-2 R137-2))
+  (net N15736334
+   (pins
+     R112-1 Q105-B R107-2 TP23-1))
+  (net N15761130
+   (pins
+     R108-2 TP19-1 Q102-B R102-1))
+  (net N16017128
+   (pins
+     R106-1 Q105-C TP17-1))
+  (net N16070612
+   (pins
+     TP14-1 Q102-C Q104-E R104-2 R135-2 R136-2))
+  (net N16078753
+   (pins
+     Q107-B R116-2 R119-2 TP26-1))
+  (net N16102351
+   (pins
+     TP28-1 R116-1 R110-1 Q108-C))
+  (net N16183544
+   (pins
+     Q104-B R104-1 TP21-1 R109-2))
+  (net N16183618
+   (pins
+     TP25-1 R109-1 Q106-C))
+  (net N16183660
+   (pins
+     Q109-C TP29-1 R117-1 R113-1))
+  (net N16183706
+   (pins
+     TP27-1 R121-2 R117-2 Q106-B))
+  (net N16184219
+   (pins
+     Q109-B R123-2 TP34-1 R120-2))
+  (net N16187606
+   (pins
+     R118-2 R122-2 Q108-B TP33-1))
+  (net N16191780
+   (pins
+     R114-1 D107-1 R120-1 TP30-1 D106-1))
+  (net N16199620
+   (pins
+     R118-1 D105-1 R115-1 TP32-1))
+  (net N16223110
+   (pins
+     TP36-1 LD11-A R127-2))
+  (net N16223118
+   (pins
+     R128-2 TP37-1 LD12-A))
+  (net N16281297
+   (pins
+     LD13-A R130-2 TP38-1))
+  (net N16291940
+   (pins
+     LD14-A TP39-1 R131-2))
+  (net N16291954
+   (pins
+     LD15-A TP40-1 R132-2))
+  (net N16291968
+   (pins
+     R133-2 LD16-A TP41-1))
+  (net N16292232
+   (pins
+     R134-2 TP42-1 LD17-A))
+  (net V_LED
+    (property 
+     (nettype S))
+   (pins
+     Q104-C TP16-1 R128-1 R127-1 R130-1 R133-1 R131-1 R132-1 R134-1)))
+)

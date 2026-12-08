@@ -1,0 +1,97 @@
+﻿PadsPlace 1203G  2026-12-03 13:13
+netlist : C:/Users/PRO/Desktop/pads/1124/LX3/parts.asc
+DXF     : C:/Users/PRO/Desktop/pads/1124/LX3/LX3a_ARRAY_2DLINE_excl_board1_1124C.dxf
+library : C:/Users/PRO/Desktop/pads/1103/LX3/hh2_lx3.asc
+config  : C:\Users\PRO\Documents\dev\padsplace_config.json
+
+① 입력 검증
+[PASS] netlist 부품 : 13개, net 5개
+[WARN] netlist part type : 'REF DECAL' 형식이라 PADS Logic part type 이 없음 → Layout 에 decal 이름이 part type 으로 들어가 ECO Compare 에서 PART DIFFERENCES 로 걸림. 비교할 PADS Logic 회로도에서 export 한 netlist('REF PARTTYPE@DECAL') 사용
+[PASS] decal 라이브러리 : 7종: YR0_C2012, 368312-1, YR1_SOD-123F, SOD-323, YR0_LED-3528, YR0_R1608, YR0_TP-0.7
+[PASS] 모든 부품 decal 확인
+[PASS] GND net : GND
+
+② 보드 준비
+       기구도면 닫힌 외곽 후보: #0 130.85x232.21mm@(0.0,0.0)
+[WARN] 패널을 보드로 고른 것 같음 : #0 130.85x232.21 mm 안에 같은 모양 39개 → 왼쪽 아래 첫째 21.71 x 20.71 mm 를 보드로 사용
+[WARN] 패널 안 보드 도면 : 왼쪽 아래 보드 안에 커넥터·LED 선이 없음 → 단품 기구도를 넣거나 도면 확인
+[PASS] 보드 외곽 : 21.71 x 20.71 mm (기구도면 위치 10.005,0.000) — 사용자 선택 → 패널 안 왼쪽 아래 보드
+[WARN] LED 위치 : 보드 안에 원(CIRCLE) 없음 → LED 자동 배치
+[WARN] 커넥터 위치 : 보드 안에 커넥터 외형 없음
+[WARN] 터치 영역(Top keepout) : 0개
+[PASS] 외곽 GND 링 : inset 0.3 mm, 폭 0.6 mm (via pad 0.6 이상)
+[PASS] 보드 array : 10 x 14 = 140 개, 패널 309.11 x 315.94 mm (최대 320.0 mm), 가이드바 좌우 8.005 mm, bar 4.0 mm, slot 2.0 mm  (가이드바 위아래 이면 130 개)
+       parts_ARRAY_2DLINE_excl_board1_1203G.dxf : .asc 와 같은 좌표, 1번 보드 = 왼쪽 아래 첫째 자리 (PADS Board Outline 이므로 파일에서 뺌). 패널 왼쪽 아래 = (253.195, 261.500) mm
+
+③ 자동 배치
+       부품 면: Top LD01 / Bottom C101, CN01, D101, D102, R101, R102, R103, TP11, TP12, TP13, TP14, TP15
+[PASS] D101 배치 : (11.00,10.45) 0° Bottom  [other, 연결 부품 가까이, 같은 net 핀까지 거리 합 0.00 mm]
+[PASS] R101 배치 : (15.50,10.50) 180° Bottom  [other, 연결 부품 가까이, 같은 net 핀까지 거리 합 2.33 mm]
+[PASS] R102 배치 : (15.50,8.50) 180° Bottom  [other, 연결 부품 가까이, 같은 net 핀까지 거리 합 4.11 mm]
+[PASS] R103 배치 : (18.75,8.50) 180° Bottom  [other, 연결 부품 가까이, 같은 net 핀까지 거리 합 1.99 mm]
+[PASS] C101 배치 : (6.50,10.50) 0° Bottom  [other, 연결 부품 가까이, 같은 net 핀까지 거리 합 2.08 mm]
+[FAIL] CN01 배치 : bottom 면에 놓을 자리가 없음
+[PASS] D102 배치 : (8.40,8.30) 0° Bottom  [other, 연결 부품 가까이, 같은 net 핀까지 거리 합 2.27 mm]
+[PASS] LD01 배치 : (18.00,8.50) 0° Top  [led, 연결 부품 가까이, 같은 net 핀까지 거리 합 0.12 mm]
+[PASS] TP11 배치 : (9.50,6.75) 0° Bottom  [tp, 같은 net 핀 가까이, 같은 net 핀까지 거리 합 1.71 mm]
+[PASS] TP13 배치 : (13.30,8.60) 0° Bottom  [tp, 같은 net 핀 가까이, 같은 net 핀까지 거리 합 1.57 mm]
+[PASS] TP15 배치 : (17.75,10.50) 0° Bottom  [tp, 같은 net 핀 가까이, 같은 net 핀까지 거리 합 1.63 mm]
+[PASS] TP14 배치 : (19.50,6.90) 0° Bottom  [tp, 같은 net 핀 가까이, 같은 net 핀까지 거리 합 1.68 mm]
+[PASS] TP12 배치 : (6.75,7.00) 0° Bottom  [tp, 같은 net 핀 가까이, 같은 net 핀까지 거리 합 1.55 mm]
+[PASS] 부품 decal 간격 : 가장 가까운 D101–TP13 0.50 mm (기준 0.5 mm)
+[PASS] TP Bottom 배치 : TP11, TP13, TP15, TP14, TP12
+[PASS] GND 링 조각 : Top 2개(터치 영역·다른 net 패드에서 끊김), Bottom 2개
+[INFO] GND via 위치 : 26개 (.asc 에 실제 via 로 넣음, net GND)
+
+④ 배선 (Top = 부품·GND Pour, Bottom = 신호선이 TP 를 지나감, 선 폭 0.30 / 간격 0.20 mm)
+       배선 순서: N16273540 → N16274059 → N16274353 → N16274427
+[PASS] 배선 N16273540 : 핀 4개 연결, 길이 약 4.5 mm, via 0개
+[PASS] 배선 N16274059 : 핀 4개 연결, 길이 약 3.7 mm, via 0개
+[PASS] 배선 N16274353 : 핀 4개 연결, 길이 약 4.2 mm, via 0개
+[FAIL] 배선 N16274427 : 연결 안 됨: LD01.A via 자리 없음, via 0개
+[PASS] GND stitch via : 2개 (Top↔Bottom GND Pour 연결)
+[PASS] GND Pour 채움 top : 341.4 mm², 1덩어리 → copper 2조각 (LED GND Solid 1, thermal 0)
+[PASS] GND Pour 채움 bottom : 310.1 mm², 1덩어리 → copper 12조각 (LED GND Solid 0, thermal 3)
+[INFO] GND Pour : Top/Bottom 외곽선(*POUR*) + 채운 copper(L1/L2, net GND) 출력 — PADS 에서 Flood 하지 않아도 됨
+[PASS] 배선 간격 검사 top : 모두 0.2 mm 이상
+[PASS] 배선 간격 검사 bottom : 모두 0.2 mm 이상
+[PASS] via 간격 검사 : 모두 0.5 mm 이상
+[PASS] via-패드 간격 검사 : 모두 0.5 mm 이상
+[PASS] via-부품 외형 간격 검사 : 모두 0.3 mm 이상
+[PASS] 배선 연결 검사 N16273540 : 한 덩어리
+[PASS] 배선 연결 검사 N16274059 : 한 덩어리
+[PASS] 배선 연결 검사 N16274353 : 한 덩어리
+[FAIL] 배선 연결 검사 N16274427 : 2 덩어리로 끊김
+       배선 via 0개, GND stitch via 2개 — .asc 에 실제 via 로 들어감
+[PASS] 거버(CAM) 문서 : 라이브러리 CAM 문서 이름 변경 0개
+[WARN] 라이브러리 도면 중 copper 층 선 : 34조각이 Top/Bottom copper 층(L1/L2)에 있음 → 거버 copper 로 나감. 라이브러리가 예전 디자인이면 그 디자인 그림도 같이 복사되므로, 템플릿(2LAYER.pcb)에서 만든 라이브러리를 쓸 것
+[INFO] 라이브러리 도면(템플릿) 복사 : 2D 선 34개, 글자 0개를 좌표·층·글자 그대로 복사 (위 제외 층 조각만 뺌) / 복사 안 함(이번 보드 것과 겹침): BOARD 1개, COPPER 9개, KEEPOUT 5개
+[PASS] Ref.Des. 실크 ↔ 패드·via·다른 부품 실크 : 겹침 없음 (패드·via 와 0.15 mm 이상)
+
+부품 배치 좌표 (PADS 에서 부품 원점을 이 값으로 이동 / mm, 보드 왼쪽 아래 = 0,0)
+       Ref    X        Y        회전   면
+       C101      6.500   10.500    0.0°  Bottom
+       D101     11.000   10.450    0.0°  Bottom
+       D102      8.400    8.300    0.0°  Bottom
+       LD01     18.000    8.500    0.0°  Top
+       R101     15.500   10.500  180.0°  Bottom
+       R102     15.500    8.500  180.0°  Bottom
+       R103     18.750    8.500  180.0°  Bottom
+       TP11      9.500    6.750    0.0°  Bottom
+       TP12      6.750    7.000    0.0°  Bottom
+       TP13     13.300    8.600    0.0°  Bottom
+       TP14     19.500    6.900    0.0°  Bottom
+       TP15     17.750   10.500    0.0°  Bottom
+       DXF 레이어: Top/Bottom = 각 면 GND 링(mirror 없음)
+         Top 영역(외곽+Top 링+터치 영역+Top 부품 참조선, via 표시는 dxf-* 층만) → dxf-TOP
+         Bottom 영역(외곽+Bottom 링+keepout+Bottom 부품 참조선, mirror 없음) → dxf-BOT
+
+출력
+       parts_PLACE_1203G.asc : 부품 배치(정렬) + 연결 + 보드 외곽 + keepout + GND 링(L1·L2) + Top 영역 선(L3) + Bottom 영역 선(L4) — File > New 후 File > Import (netlist Import 불필요)
+       층별 DXF (PADS 에서 층 선택 칸을 그 층으로 바꾼 뒤 Import, 단위 Metric). 좌표 = .asc 와 같음 (보드 왼쪽 아래 = 263.200, 261.500 mm):
+         L01 Top                ← parts_L01_Top_1203G.dxf
+         L02 Bottom             ← parts_L02_Bottom_1203G.dxf
+         L03 dxf-TOP            ← parts_L03_dxf-TOP_1203G.dxf
+         L04 dxf-BOT            ← parts_L04_dxf-BOT_1203G.dxf
+
+결과: FAIL 3, WARN 7

@@ -1,0 +1,31 @@
+*PADS2000*
+*PART*
+C10              YR0_C1608
+C11              YR0_C1608
+C12              YR0_C1608
+FM1              FMARK
+FM2              FMARK
+FM3              FMARK
+FM4              FMARK
+HH1              MT-NTH4.0
+HH2              MT-NTH4.0
+HH3              MT-NTH4.0
+HH4              MT-NTH4.0
+J2               YR0_KM32A-4P-SV
+LD2              YR0_IWS-E3536-BGR
+P5               TP-SMD(0.7)
+P6               TP-SMD(0.7)
+P7               TP-SMD(0.7)
+P8               TP-SMD(0.7)
+
+*NET*
+*SIGNAL* B2
+J2.4 P6.1 LD2.3 C12.2
+*SIGNAL* G2
+J2.3 P8.1 LD2.2 C11.2
+*SIGNAL* N19637029
+J2.1 LD2.4 LD2.5 LD2.6 LD2.7 LD2.8 C11.1 C10.1
+C12.1 P5.1
+*SIGNAL* R2
+J2.2 LD2.1 P7.1 C10.2
+*END*

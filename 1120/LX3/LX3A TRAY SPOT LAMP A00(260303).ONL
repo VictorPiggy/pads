@@ -1,0 +1,295 @@
+(PCB "LX3A TRAY SPOT LAMP A00(260303)"
+ (description
+  (timeStamp "2026 11 20 05 07 44")
+  (program "CAPTURE.EXE" (Version "17.2-2016"))
+  (source "Original data from OrCAD/CAPTURE schematic")
+  (title "")
+  (date "Wednesday, August 26, 2026")
+  (document "C:\\USERS\\PRO\\DESKTOP\\PADS\\1120\\LX3\\LX3A TRAY SPOT LAMP A00(260303).DSN")
+  (revision "A.00")
+  (organization "")
+  (address1 "")
+  (address2 "")
+  (address3 "")
+  (address4 "")
+  (partvaluecombine "{Value}")
+  (pcbfootprintcombine "{PCB Footprint}"))
+ (structure )
+ (placement
+  (component R
+   (place R101
+    (property 
+     (timestamp 00EF67CB)
+     ("Source Package" R)
+     (Value 1.8K)
+     ("PCB Footprint" YR0_R1608)))
+   (place R102
+    (property 
+     (timestamp 00F8539A)
+     ("Source Package" R)
+     (Value 1.8K)
+     ("PCB Footprint" YR0_R1608)))
+   (place R103
+    (property 
+     (timestamp 00F853EC)
+     ("Source Package" R)
+     (Value 100)
+     ("PCB Footprint" YR0_R1608))))
+  (component CON4_21
+   (place CN01
+    (property 
+     (timestamp 00F723ED)
+     ("Source Package" CON4_21)
+     (Value "368312-1(TE)")
+     ("PCB Footprint" "368312-1"))))
+  (component LED_1
+   (place LD01
+    (property 
+     (timestamp 00F19020)
+     ("Source Package" LED_1)
+     (Value "L3512-NW-NXIP(WHITE)")
+     ("PCB Footprint" "YR0_LED-3528"))))
+  (component "T POINT R_1"
+   (place TP11
+    (property 
+     (timestamp 00EE8D3F)
+     ("Source Package" "T POINT R_1")
+     (Value TP)
+     ("PCB Footprint" "YR0_TP-0.7")))
+   (place TP12
+    (property 
+     (timestamp 00F8549C)
+     ("Source Package" "T POINT R_1")
+     (Value TP)
+     ("PCB Footprint" "YR0_TP-0.7")))
+   (place TP13
+    (property 
+     (timestamp 00F854CC)
+     ("Source Package" "T POINT R_1")
+     (Value TP)
+     ("PCB Footprint" "YR0_TP-0.7")))
+   (place TP14
+    (property 
+     (timestamp 00F854DC)
+     ("Source Package" "T POINT R_1")
+     (Value TP)
+     ("PCB Footprint" "YR0_TP-0.7")))
+   (place TP15
+    (property 
+     (timestamp 00F854EC)
+     ("Source Package" "T POINT R_1")
+     (Value TP)
+     ("PCB Footprint" "YR0_TP-0.7"))))
+  (component DIODE_2
+   (place D101
+    (property 
+     (timestamp 00F6FD26)
+     ("Source Package" DIODE_2)
+     (Value "DSR1M-Q1")
+     ("PCB Footprint" "YR1_SOD-123F"))))
+  (component "CAPACITOR NON-POL"
+   (place C101
+    (property 
+     (timestamp 00EE8CC5)
+     ("Source Package" "CAPACITOR NON-POL")
+     (Value "103(OP)/2012")
+     ("PCB Footprint" YR0_C2012))))
+  (component PESD1LIN_2
+   (place D102
+    (property 
+     (timestamp 00F856AA)
+     ("Source Package" PESD1LIN_2)
+     (Value "PG1524DBUSC-RTK/HU")
+     ("PCB Footprint" "SOD-323")))))
+ (library
+  (image LED_1
+   (property 
+    (sourcelib "D:\\PADS PROJECTS\\1. ARTWORK\\(05) DE TGS INDICATOR\\DE_LHD\\REV 0.1_(YJ15A017)\\DE LHD TGS INDICATOR_REV0.1(150612).DSN"))
+   (pin 999 A
+    (property 
+     (pinname 1)
+     (pintype 4)
+     (Name 1)
+     (Number A)
+     ("Swap Id" "-1")
+     (Type Passive)
+     ("Net Name" N16274427)
+     (Order 0)
+     ("Is No Connect" False)))
+   (pin 999 K
+    (property 
+     (pinname 2)
+     (pintype 4)
+     (Name 2)
+     (Number K)
+     ("Swap Id" "-1")
+     (Type Passive)
+     ("Net Name" GND)
+     (Order 1)
+     ("Is No Connect" False))))
+  (image R
+   (property 
+    (sourcelib "C:\\PROGRAM FILES\\ORCAD\\CAPTURE\\LIBRARY\\DISCRETE.OLB"))
+   (pin 999 1
+    (property 
+     (pinname 1)
+     (pintype 4)
+     (Name 1)
+     (Number 1)
+     ("Swap Id" "-1")
+     (Type Passive)
+     ("Net Name" N16274059)
+     (Order 0)
+     ("Is No Connect" False)))
+   (pin 999 2
+    (property 
+     (pinname 2)
+     (pintype 4)
+     (Name 2)
+     (Number 2)
+     ("Swap Id" "-1")
+     (Type Passive)
+     ("Net Name" N16274353)
+     (Order 1)
+     ("Is No Connect" False))))
+  (image "T POINT R_1"
+   (property 
+    (sourcelib "C:\\DOCUMENTS AND SETTINGS\\ADMINISTRATOR\\바탕 화면\\윤진\\회로도\\DEBUG1.DSN"))
+   (pin 999 1
+    (property 
+     (pinname TP)
+     (pintype 4)
+     (Name TP)
+     (Number 1)
+     ("Swap Id" "-1")
+     (Type Passive)
+     ("Net Name" N16273540)
+     (Order 0)
+     ("Is No Connect" False))))
+  (image CON4_21
+   (property 
+    (sourcelib "\\\\172.30.1.240\\개발1팀\\50000 회로 DATA\\20. RAW DATA\\개발진행\\(27년 4월) LX3A\\서연이화\\SPOT LAMP\\001. FR\\REV 0.0_(YJ16A0XX)\\SCHEMATIC\\LX3A SPOT LAMP A.00(260304).DSN"))
+   (pin 999 3
+    (property 
+     (pinname ILL+)
+     (pintype 4)
+     (Name ILL+)
+     (Number 3)
+     ("Swap Id" "-1")
+     (Type Passive)
+     ("Net Name" N16273540)
+     (Order 0)
+     ("Is No Connect" False)))
+   (pin 999 2
+    (property 
+     (pinname NC)
+     (pintype 4)
+     (Name NC)
+     (Number 2)
+     ("Swap Id" "-1")
+     (Type Passive)
+     (Order 1)
+     ("Is No Connect" False)))
+   (pin 999 1
+    (property 
+     (pinname GND)
+     (pintype 4)
+     (Name GND)
+     (Number 1)
+     ("Swap Id" "-1")
+     (Type Passive)
+     ("Net Name" GND)
+     (Order 2)
+     ("Is No Connect" False))))
+  (image DIODE_2
+   (property 
+    (sourcelib "\\\\172.30.1.240\\개발1팀\\50000 회로 DATA\\20. RAW DATA\\개발진행\\(000)NX5\\에코플라스틱\\001. TGS\\대, 내외 자료\\참고_문\\250226\\NX5 TGS INDICATOR_A.00(250227).DSN"))
+   (pin 999 1
+    (property 
+     (pinname A)
+     (pintype 4)
+     (Name A)
+     (Number 1)
+     ("Swap Id" "-1")
+     (Type Passive)
+     ("Net Name" N16273540)
+     (Order 0)
+     ("Is No Connect" False)))
+   (pin 999 2
+    (property 
+     (pinname K)
+     (pintype 4)
+     (Name K)
+     (Number 2)
+     ("Swap Id" "-1")
+     (Type Passive)
+     ("Net Name" N16274059)
+     (Order 1)
+     ("Is No Connect" False))))
+  (image PESD1LIN_2
+   (property 
+    (sourcelib "\\\\172.30.1.240\\개발1팀\\50000 회로 DATA\\20. RAW DATA\\개발진행\\(27년 4월) LX3A\\서연이화\\SPOT LAMP\\001. FR\\A.00\\SCHEMATIC\\LX3A SPOT LAMP A.00(260304).DSN"))
+   (pin 999 2
+    (property 
+     (pinname K)
+     (pintype 4)
+     (Name K)
+     (Number 2)
+     ("Swap Id" "-1")
+     (Type Passive)
+     ("Net Name" N16273540)
+     (Order 0)
+     ("Is No Connect" False)))
+   (pin 999 1
+    (property 
+     (pinname A)
+     (pintype 4)
+     (Name A)
+     (Number 1)
+     ("Swap Id" "-1")
+     (Type Passive)
+     ("Net Name" GND)
+     (Order 1)
+     ("Is No Connect" False))))
+  (image "CAPACITOR NON-POL"
+   (property 
+    (sourcelib C:\\ORCAD\\PV741\\1.OLB))
+   (pin 999 1
+    (property 
+     (pinname 1)
+     (pintype 4)
+     (Name 1)
+     ("Swap Id" "-1")
+     (Type Passive)
+     ("Net Name" N16273540)
+     (Order 0)
+     ("Is No Connect" False)))
+   (pin 999 2
+    (property 
+     (pinname 2)
+     (pintype 4)
+     (Name 2)
+     ("Swap Id" "-1")
+     (Type Passive)
+     ("Net Name" GND)
+     (Order 1)
+     ("Is No Connect" False)))))
+ (network
+  (net GND
+    (property 
+     (nettype S))
+   (pins
+     C101-2 LD01-K CN01-1 TP12-1 D102-1))
+  (net N16273540
+   (pins
+     TP11-1 C101-1 D101-1 CN01-3 D102-2))
+  (net N16274059
+   (pins
+     R101-1 D101-2 R102-1 TP13-1))
+  (net N16274353
+   (pins
+     R101-2 R102-2 R103-1 TP15-1))
+  (net N16274427
+   (pins
+     LD01-A R103-2 TP14-1)))
+)

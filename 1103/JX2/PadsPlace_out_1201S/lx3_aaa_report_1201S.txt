@@ -1,0 +1,15 @@
+﻿PadsPlace 1201S  2026-12-01 16:03
+netlist : C:/Users/PRO/Desktop/pads/1103/JX2/lx3_aaa.asc
+DXF     : C:/Users/PRO/Desktop/pads/1103/JX2/JX2_outline_1line_flat.dxf
+library : C:/Users/PRO/Desktop/pads/1103/LX3/t2.asc
+config  : C:\Users\PRO\Documents\dev\padsplace_config.json
+
+① 입력 검증
+[PASS] netlist 부품 : 13개, net 5개
+[FAIL] decal 라이브러리 : 0종: 
+[FAIL] decal 없음 : 368312-1, SOD-323, YR0_C2012, YR0_LED-3528, YR0_R1608, YR0_TP-0.7, YR1_SOD-123F → 라이브러리에 추가하거나 decal_alias 에 등록
+[PASS] GND net : GND
+
+입력 오류가 있어 배치를 진행하지 않습니다.
+
+결과: FAIL 2, WARN 0

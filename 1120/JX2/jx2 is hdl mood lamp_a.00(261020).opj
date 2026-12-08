@@ -1,0 +1,29 @@
+(ExpressProject ""
+  (ProjectVersion "19981106")
+  (ProjectType "PCB")
+  (Folder "Design Resources"
+    (Folder "Library")
+    (File ".\jx2 is hdl mood lamp_a.00(261020).dsn"
+      (Type "Schematic Design"))
+    (BuildFileAddedOrDeleted "x")
+    (CompileFileAddedOrDeleted "x")
+    (NoModify))
+  (Folder "Outputs")
+  (Folder "Referenced Projects")
+  (PartMRUSelector)
+  (ISPCBBASICLICENSE "false")
+  (GlobalState
+    (FileView
+      (Path "Design Resources")
+      (Path "Design Resources" ".\jx2 is hdl mood lamp_a.00(261020).dsn")
+      (Path "Design Resources" ".\jx2 is hdl mood lamp_a.00(261020).dsn"
+         "Local Control Unit V2.2")
+      (Select "Design Resources" ".\jx2 is hdl mood lamp_a.00(261020).dsn"
+         "Local Control Unit V2.2" "IS HDL MOOD LAMP"))
+    (HierarchyView)
+    (Doc
+      (Type "COrCapturePMDoc")
+      (Frame
+        (Placement "44 0 1 -1 -1 -8 -31 0 200 0 514"))
+      (Tab 0)))
+  (MPSSessionName "PRO"))

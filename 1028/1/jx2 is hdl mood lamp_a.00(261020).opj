@@ -1,0 +1,64 @@
+(ExpressProject ""
+  (ProjectVersion "19981106")
+  (ProjectType "PCB")
+  (Folder "Design Resources"
+    (Folder "Library")
+    (File ".\jx2 is hdl mood lamp_a.00(261020).dsn"
+      (Type "Schematic Design"))
+    (BuildFileAddedOrDeleted "x")
+    (CompileFileAddedOrDeleted "x")
+    (Netlist_TAB "8")
+    (OTHER_Part_Value "{Value}")
+    (OTHER_Netlist_File "C:\Users\PRO\Desktop\pads\1102\hh2.asc")
+    (OTHER_Netlist_File2 "JX2 IS HDL MOOD LAMP_A.00(261020).CMP")
+    (OTHER_View_Output "FALSE")
+    (OTHER_View_Output2 "FALSE")
+    (OTHER_Formatter "orPadspcb64.dll")
+    (OTHER_PCB_Footprint "{PCB Footprint}")
+    (OTHER_Switch0 "FALSE")
+    (OTHER_Switch1 "FALSE")
+    (OTHER_Switch2 "FALSE")
+    (OTHER_Switch3 "FALSE")
+    (OTHER_Switch4 "FALSE")
+    (OTHER_Switch5 "FALSE")
+    (OTHER_Switch6 "FALSE")
+    (NoModify))
+  (Folder "Outputs"
+    (File ".\jx2 is hdl mood lamp_a.00(261020).asc"
+      (Type "Report"))
+    (File "c:\users\pro\desktop\pads\1102\chrome 원격 데스크톱.lnk"
+      (Type "Report"))
+    (File "c:\users\pro\desktop\pads\1102\hh.asc"
+      (Type "Report"))
+    (File "c:\users\pro\desktop\pads\1102\hh2.asc"
+      (Type "Report")))
+  (Folder "Referenced Projects")
+  (ISPCBBASICLICENSE "false")
+  (PartMRUSelector)
+  (MPSSessionName "PRO")
+  (GlobalState
+    (FileView
+      (Path "Design Resources")
+      (Path "Design Resources" ".\jx2 is hdl mood lamp_a.00(261020).dsn")
+      (Path "Design Resources" ".\jx2 is hdl mood lamp_a.00(261020).dsn"
+         "Local Control Unit V2.2")
+      (Path "Outputs")
+      (Select "Design Resources" ".\jx2 is hdl mood lamp_a.00(261020).dsn"
+         "Local Control Unit V2.2" "IS HDL MOOD LAMP"))
+    (HierarchyView)
+    (Doc
+      (Type "COrCapturePMDoc")
+      (Frame
+        (Placement "44 0 1 -1 -1 -8 -31 0 795 0 559"))
+      (Tab 0))
+    (Doc
+      (Type "COrSchematicDoc")
+      (Frame
+        (Placement "44 0 1 320 785 -1 -1 74 1789 130 813")
+        (Scroll "0 340")
+        (Zoom "200")
+        (Occurrence "/"))
+      (Path
+         "C:\USERS\PRO\DESKTOP\PADS\1028\1\JX2 IS HDL MOOD LAMP_A.00(261020).DSN")
+      (Schematic "Local Control Unit V2.2")
+      (Page "IS HDL MOOD LAMP"))))

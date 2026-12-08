@@ -1,0 +1,30 @@
+{
+  "board_size_mm": [
+    20.33,
+    33.32
+  ],
+  "dxf_view": "top",
+  "gnd_net": "auto",
+  "decal_alias": {
+    "TP-SMD(0.7)": "YR0_TP-0.7"
+  },
+  "asc_offset_mm": [
+    263.2,
+    261.5
+  ],
+  "side_ref": {
+    "C101": "bottom",
+    "CN11": "top",
+    "D101": "bottom",
+    "D102": "bottom",
+    "LD11": "top",
+    "R101": "bottom",
+    "R102": "bottom",
+    "R103": "bottom",
+    "TP11": "bottom",
+    "TP12": "bottom",
+    "TP13": "bottom",
+    "TP14": "bottom",
+    "TP15": "bottom"
+  }
+}

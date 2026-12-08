@@ -1,0 +1,318 @@
+(PCB "JX2 IS HDL MOOD LAMP_A.00(261020)"
+ (description
+  (timeStamp "2026 11 02 00 35 08")
+  (program "CAPTURE.EXE" (Version "17.2-2016"))
+  (source "Original data from OrCAD/CAPTURE schematic")
+  (title "")
+  (date "Wednesday, October 28, 2026")
+  (document "C:\\USERS\\PRO\\DESKTOP\\PADS\\1028\\1\\JX2 IS HDL MOOD LAMP_A.00(261020).DSN")
+  (revision "A.00")
+  (organization "")
+  (address1 "")
+  (address2 "")
+  (address3 "")
+  (address4 "")
+  (partvaluecombine "{Value}")
+  (pcbfootprintcombine "{PCB Footprint}"))
+ (structure )
+ (placement
+  (component R
+   (place R101
+    (property 
+     (timestamp 012B321D)
+     ("Source Package" R)
+     (Value 3.9K/3216)
+     ("PCB Footprint" YR0_R3216)))
+   (place R102
+    (property 
+     (timestamp 012B323E)
+     ("Source Package" R)
+     (Value 3.9K/3216)
+     ("PCB Footprint" YR0_R3216)))
+   (place R103
+    (property 
+     (timestamp 012B325C)
+     ("Source Package" R)
+     (Value 100/3216)
+     ("PCB Footprint" YR0_R3216))))
+  (component D_0
+   (place D102
+    (property 
+     (timestamp 012B3252)
+     ("Source Package" D_0)
+     (Value "BZT52-B6V8-AU")
+     ("PCB Footprint" "YR1_SOD-123"))))
+  (component BAS70/SOT_2
+   (place D101
+    (property 
+     (timestamp 012B320D)
+     ("Source Package" BAS70/SOT_2)
+     (Value "SM4004FL-Q")
+     ("PCB Footprint" "YR1_SOD-123F"))))
+  (component LED_6
+   (place LD11
+    (property 
+     (timestamp 012B322F)
+     ("Source Package" LED_6)
+     (Value "IWS-L3512-PW-CK32")
+     ("PCB Footprint" "YR0_LED-3528"))))
+  (component "T POINT R_1"
+   (place TP11
+    (property 
+     (timestamp 012B3266)
+     ("Source Package" "T POINT R_1")
+     (Value TP)
+     ("PCB Footprint" "YR0_TP-0.7")))
+   (place TP12
+    (property 
+     (timestamp 012B326B)
+     ("Source Package" "T POINT R_1")
+     (Value TP)
+     ("PCB Footprint" "YR0_TP-0.7")))
+   (place TP13
+    (property 
+     (timestamp 012B3270)
+     ("Source Package" "T POINT R_1")
+     (Value TP)
+     ("PCB Footprint" "YR0_TP-0.7")))
+   (place TP14
+    (property 
+     (timestamp 012B3279)
+     ("Source Package" "T POINT R_1")
+     (Value TP)
+     ("PCB Footprint" "YR0_TP-0.7")))
+   (place TP15
+    (property 
+     (timestamp 012B327E)
+     ("Source Package" "T POINT R_1")
+     (Value TP)
+     ("PCB Footprint" "YR0_TP-0.7"))))
+  (component "HEADER 2x5_13"
+   (place CN11
+    (property 
+     ("Verified date" "2005-12-19")
+     (timestamp 012B3227)
+     ("Verified by" "Lars Helge Mo")
+     ("Source Package" "HEADER 2x5_13")
+     (Value "KH1700138-20")
+     ("PCB Footprint" KH1700138)
+     (FootprintStatus "'Active (Verified)'")
+     (Status Active)
+     (AN "A08-0081")
+     (ComponentStatus "'Active (verified)'"))))
+  (component "CAPACITOR NON-POL"
+   (place C101
+    (property 
+     (timestamp 012B3215)
+     ("Source Package" "CAPACITOR NON-POL")
+     (Value "103(OP) 2012")
+     ("PCB Footprint" YR0_C2012)))))
+ (library
+  (image R
+   (property 
+    (sourcelib C:\\CADENCE\\SPB_16.2\\TOOLS\\CAPTURE\\LIBRARY\\DISCRETE.OLB))
+   (pin 999 1
+    (property 
+     (pinname 1)
+     (pintype 4)
+     (Name 1)
+     (Number 1)
+     ("Swap Id" "-1")
+     (Type Passive)
+     ("Net Name" N19608134)
+     (Order 0)
+     ("Is No Connect" False)))
+   (pin 999 2
+    (property 
+     (pinname 2)
+     (pintype 4)
+     (Name 2)
+     (Number 2)
+     ("Swap Id" "-1")
+     (Type Passive)
+     ("Net Name" N19620397)
+     (Order 1)
+     ("Is No Connect" False))))
+  (image "T POINT R_1"
+   (property 
+    (sourcelib "C:\\DOCUMENTS AND SETTINGS\\ADMINISTRATOR\\바탕 화면\\윤진\\회로도\\DEBUG1.DSN"))
+   (pin 999 1
+    (property 
+     (pinname TP)
+     (pintype 4)
+     (Name TP)
+     (Number 1)
+     ("Swap Id" "-1")
+     (Type Passive)
+     ("Net Name" ILL+)
+     (Order 0)
+     ("Is No Connect" False))))
+  (image LED_6
+   (property 
+    (sourcelib "\\\\172.30.1.240\\개발1팀\\50000 회로 DATA\\20. RAW DATA\\개발진행\\(28년 6월) JX2\\001. IS HDL LAMP 덕양\\001. XX_LHD\\REV 0.0_(YJ16A0XX)\\SCHEMATIC\\JX2 IS HDL MOOD LAMP_A.00(261020).DSN"))
+   (pin 999 A
+    (property 
+     (pinname 1)
+     (pintype 4)
+     (Name 1)
+     (Number A)
+     ("Swap Id" "-1")
+     (Type Passive)
+     ("Net Name" N19620303)
+     (Order 0)
+     ("Is No Connect" False)))
+   (pin 999 K
+    (property 
+     (pinname 2)
+     (pintype 4)
+     (Name 2)
+     (Number K)
+     ("Swap Id" "-1")
+     (Type Passive)
+     ("Net Name" GND)
+     (Order 1)
+     ("Is No Connect" False))))
+  (image BAS70/SOT_2
+   (property 
+    (sourcelib "\\\\172.30.1.240\\개발1팀\\50000 회로 DATA\\20. RAW DATA\\개발진행\\(28년 6월) JX2\\001. IS HDL LAMP 덕양\\001. XX_LHD\\REV 0.0_(YJ16A0XX)\\SCHEMATIC\\JX2 IS HDL MOOD LAMP_A.00(261020).DSN"))
+   (pin 999 1
+    (property 
+     (pinname A)
+     (pintype 4)
+     (Name A)
+     (Number 1)
+     ("Swap Id" "-1")
+     (Type Passive)
+     ("Net Name" ILL+)
+     (Order 0)
+     ("Is No Connect" False)))
+   (pin 999 2
+    (property 
+     (pinname K)
+     (pintype 4)
+     (Name K)
+     (Number 2)
+     ("Swap Id" "-1")
+     (Type Passive)
+     ("Net Name" N19608134)
+     (Order 1)
+     ("Is No Connect" False))))
+  (image D_0
+   (property 
+    (sourcelib "\\\\172.30.1.240\\개발1팀\\50000 회로 DATA\\20. RAW DATA\\개발진행\\(28년 6월) JX2\\001. IS HDL LAMP 덕양\\001. XX_LHD\\REV 0.0_(YJ16A0XX)\\SCHEMATIC\\JX2 IS HDL MOOD LAMP_A.00(261020).DSN"))
+   (pin 999 1
+    (property 
+     (pinname A)
+     (pintype 4)
+     (Name A)
+     (Number 1)
+     ("Swap Id" "-1")
+     (Type Passive)
+     ("Net Name" GND)
+     (Order 0)
+     ("Is No Connect" False)))
+   (pin 999 2
+    (property 
+     (pinname K)
+     (pintype 4)
+     (Name K)
+     (Number 2)
+     ("Swap Id" "-1")
+     (Type Passive)
+     ("Net Name" N19620397)
+     (Order 1)
+     ("Is No Connect" False))))
+  (image "CAPACITOR NON-POL"
+   (property 
+    (sourcelib C:\\CADENCE\\SPB_16.2\\TOOLS\\CAPTURE\\LIBRARY\\DISCRETE.OLB))
+   (pin 999 1
+    (property 
+     (pinname 1)
+     (pintype 4)
+     (Name 1)
+     (Number 1)
+     ("Swap Id" "-1")
+     (Type Passive)
+     ("Net Name" GND)
+     (Order 0)
+     ("Is No Connect" False)))
+   (pin 999 2
+    (property 
+     (pinname 2)
+     (pintype 4)
+     (Name 2)
+     (Number 2)
+     ("Swap Id" "-1")
+     (Type Passive)
+     ("Net Name" ILL+)
+     (Order 1)
+     ("Is No Connect" False))))
+  (image "HEADER 2x5_13"
+   (property 
+    (sourcelib "\\\\172.30.1.240\\개발1팀\\50000 회로 DATA\\20. RAW DATA\\개발진행\\(28년 6월) JX2\\001. IS HDL LAMP 덕양\\001. XX_LHD\\REV 0.0_(YJ16A0XX)\\SCHEMATIC\\JX2 IS HDL MOOD LAMP_A.00(261020).DSN")
+    ("Verified date" "2005-12-19")
+    ("Verified by" "Lars Helge Mo")
+    (Status Active))
+   (pin 999 2
+    (property 
+     (pinname "ILL-")
+     (pintype 4)
+     (Name "ILL-")
+     (Number 2)
+     ("Swap Id" "-1")
+     (Type Passive)
+     ("Net Name" GND)
+     (Order 0)
+     ("Is No Connect" False)))
+   (pin 999 1
+    (property 
+     (pinname ILL+)
+     (pintype 4)
+     (Name ILL+)
+     (Number 1)
+     ("Swap Id" "-1")
+     (Type Passive)
+     ("Net Name" ILL+)
+     (Order 1)
+     ("Is No Connect" False)))
+   (pin 999 3
+    (property 
+     (pinname GND)
+     (pintype 7)
+     (Name GND)
+     (Number 3)
+     ("Swap Id" "-1")
+     (Type Power)
+     ("Net Name" GND)
+     (Order 2)
+     ("Is No Connect" False)))
+   (pin 999 4
+    (property 
+     (pinname GND)
+     (pintype 7)
+     (Name GND)
+     (Number 4)
+     ("Swap Id" "-1")
+     (Type Power)
+     ("Net Name" GND)
+     (Order 3)
+     ("Is No Connect" False)))))
+ (network
+  (net GND
+    (property 
+     (nettype S))
+   (pins
+     LD11-K D102-1 C101-1 CN11-2 CN11-3 CN11-4 TP15-1))
+  (net ILL+
+   (pins
+     D101-1 TP11-1 C101-2 CN11-1))
+  (net N19608134
+   (pins
+     R102-1 R101-1 D101-2 TP12-1))
+  (net N19620303
+   (pins
+     LD11-A TP14-1 R103-2))
+  (net N19620397
+   (pins
+     TP13-1 R102-2 R101-2 D102-2 R103-1)))
+)
